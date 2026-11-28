@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ana &amp; Luis | Invitación de boda</title>
+  <meta name="description" content="Invitación de boda de Ana y Luis. Nos encantaría que nos acompañes.">
+  <meta name="theme-color" content="#fdf2f8">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ana &amp; Luis | Invitación de boda">
+  <meta property="og:description" content="Nos encantaría que nos acompañes en nuestro día.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Infant:wght@300;400;500;600;700&amp;family=Great+Vibes&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#detalles">Saltar a los detalles</a>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">Nos casamos</p>
+      <h1 id="novios">Ana &amp; Luis</h1>
+      <p class="hero-fecha" id="fecha-resumen">Sábado 12 de junio de 2027</p>
+
+      <svg class="ornamento" viewBox="0 0 240 92" fill="none" aria-hidden="true">
+        <path d="M120 8C95 30 76 51 76 70C76 82 86 88 96 82C106 76 114 61 120 43C126 61 134 76 144 82C154 88 164 82 164 70C164 51 145 30 120 8Z" stroke="currentColor" stroke-width="1.2"/>
+        <path d="M14 72H94M146 72H226" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+        <circle cx="120" cy="18" r="3" fill="currentColor"/>
+        <circle cx="14" cy="72" r="2" fill="currentColor"/>
+        <circle cx="226" cy="72" r="2" fill="currentColor"/>
+      </svg>
+
+      <p class="invitacion">Nos encantaría que nos acompañes a celebrar este día tan especial.</p>
+
+      <div class="countdown" role="timer" aria-label="Tiempo restante para la boda">
+        <div><strong id="dias">--</strong><span>Días</span></div>
+        <div><strong id="horas">--</strong><span>Horas</span></div>
+        <div><strong id="minutos">--</strong><span>Minutos</span></div>
+        <div><strong id="segundos">--</strong><span>Segundos</span></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="seccion" id="detalles">
+      <p class="seccion-kicker">El día</p>
+      <h2>Ceremonia y celebración</h2>
+      <div class="tarjetas">
+        <article class="tarjeta-detalle">
+          <p class="tarjeta-label">Ceremonia</p>
+          <h3 id="ceremonia-hora">17:00</h3>
+          <p id="ceremonia-lugar">Jardín Las Rosas</p>
+        </article>
+        <article class="tarjeta-detalle">
+          <p class="tarjeta-label">Recepción</p>
+          <h3 id="recepcion-hora">19:00</h3>
+          <p>Cena, brindis y baile</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="seccion" id="galeria">
+      <p class="seccion-kicker">Nuestros momentos</p>
+      <h2>Un vistazo</h2>
+      <div class="fotos">
+        <div class="foto-marco" role="img" aria-label="Espacio para la primera foto de la pareja"><span>Foto 1</span></div>
+        <div class="foto-marco" role="img" aria-label="Espacio para la segunda foto de la pareja"><span>Foto 2</span></div>
+        <div class="foto-marco" role="img" aria-label="Espacio para la tercera foto de la pareja"><span>Foto 3</span></div>
+      </div>
+    </section>
+
+    <section class="seccion" id="vestimenta">
+      <div class="nota">
+        <p class="seccion-kicker">Vestimenta</p>
+        <h2>Semiformal</h2>
+        <p id="vestimenta-texto">Vení cómodo y elegante.</p>
+      </div>
+    </section>
+
+    <section class="seccion" id="lugar">
+      <p class="seccion-kicker">Dónde</p>
+      <h2 id="lugar-nombre">Jardín Las Rosas</h2>
+      <address id="lugar-direccion">Calle Reforma 123, Colonia Centro, Guadalajara, Jal.</address>
+      <a class="enlace-maps" id="enlace-maps" href="https://www.google.com/maps/search/?api=1&amp;query=Jard%C3%ADn+Las+Rosas+Guadalajara" target="_blank" rel="noopener">Ver en el mapa</a>
+    </section>
+
+    <section class="seccion" id="confirmar">
+      <p class="seccion-kicker">Confirmación</p>
+      <h2>Nos encantará saber que vas a estar</h2>
+      <p class="confirmar-texto">Podés confirmar tu asistencia con un mensaje rápido.</p>
+      <div class="botones">
+        <a class="btn btn-principal" id="btn-whatsapp" href="#" target="_blank" rel="noopener">Confirmar por WhatsApp</a>
+        <a class="btn btn-secundario" id="btn-email" href="#">Confirmar por email</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p id="footer-novios">Ana &amp; Luis</p>
+    <p>Nos vemos pronto.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Thunders - Equipo de Basketball. Roster, historia, próximos partidos y comunidad.">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>Thunders - Equipo de Basketball</title>
+    <link rel="icon" type="image/png" href="images/logo-t.png">
+    <link rel="apple-touch-icon" href="images/logo-t.png">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.12"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+3:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="disenio.css">
+</head>
+<body>
+    <nav aria-label="Navegación principal">
+        <div class="nav-logo"><img src="images/logo-t.png" alt="Thunders Logo"></div>
+        <ul>
+            <li><a class="nav-link" href="#jugadores">Jugadores</a></li>
+            <li><a class="nav-link" href="#historia">Historia</a></li>
+            <li><a class="nav-link" href="#partidos">Partidos</a></li>
+            <li><a class="nav-link" href="#galeria">Galería</a></li>
+            <li><a class="nav-link" href="#videos">Videos</a></li>
+            <li><a class="nav-link" href="#aficion">Afición</a></li>
+        </ul>
+        <a class="nav-cta" href="#partidos">PROXIMOS PARTIDOS</a>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero">
+        <div class="hero-bg" aria-hidden="true"><img id="heroImg" src="images/foto.avif" alt=""><div class="hero-pattern"></div></div>
+        <div class="hero-inner">
+            <span class="hero-kicker"><span class="dot"></span> Temporada 2026 · Liga Nacional</span>
+            <h1>THUN<wbr>DERS<br><span>BASKETBALL</span></h1>
+            <p class="hero-sub">Pasión, equipo y victoria. Tres campeonatos nos respaldan. Vive cada partido con la familia Thunders en Arena Central.</p>
+            <div class="hero-actions">
+                <a class="btn-primary" href="#jugadores">Ver Roster
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </a>
+                <a class="btn-ghost" href="#partidos">Próximos partidos</a>
+            </div>
+            <div class="hero-stats" role="list" aria-label="Logros del equipo">
+                <div class="stat" role="listitem"><b>2014</b><span>Fundación</span></div>
+                <div class="stat" role="listitem"><b>3×</b><span>Campeones</span></div>
+                <div class="stat" role="listitem"><b>14+1</b><span>Jugadores + Coach</span></div>
+            </div>
+        </div>
+        <div class="hero-scroll" aria-hidden="true">Desliza</div>
+    </header>
+
+    <!-- VALUE STRIP -->
+    <div class="strip">
+        <div class="strip-inner">
+            <div class="strip-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a15 15 0 010 18M3 12h18M5.5 5.5c3 3 9.5 3 13 0M5.5 18.5c3-3 9.5-3 13 0"/></svg>
+                <div><b>Juego en equipo</b><span>Disciplina y mejora continua</span></div>
+            </div>
+            <div class="strip-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-4.5-9-9c-1.5-3.5 1-7 4.5-7 2 0 3.5 1 4.5 2.5C13 6 14.5 5 16.5 5 20 5 22.5 8.5 21 12c-2 4.5-9 9-9 9z"/></svg>
+                <div><b>Comunidad</b><span>Miles de aficionados cada partido</span></div>
+            </div>
+            <div class="strip-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 01-10 0V4zM7 6H4a1 1 0 00-1 1c0 2 1.5 3.5 4 3.5M17 6h3a1 1 0 011 1c0 2-1.5 3.5-4 3.5"/></svg>
+                <div><b>Competencia elite</b><span>Campeones Liga La Piedad 2023</span></div>
+            </div>
+        </div>
+    </div>
+
+    <section id="jugadores" class="block">
+        <span class="section-kicker">Plantilla 2026</span>
+        <h2 class="section-title">Nuestro <em>Roster</em></h2>
+        <p class="section-sub">Quince fichas que combinan experiencia y juventud, incluido Omar Elorza (#27) como jugador-coach. Toca una tarjeta para ver estadísticas y perfil completo.</p>
+        <div class="players-grid">
+            <div class="player-card js-player" data-index="0" tabindex="0" role="button" aria-label="Ver perfil de Daria">
+                <div class="player-number-badge">10</div>
+                <div class="player-left">
+                    <div class="player-name">Dario</div>
+                    <div class="player-position">Base</div>
+                    <div class="player-stats">
+                        <div class="player-stat"><span class="player-stat-label">Peso</span><span class="player-stat-value">110 kg</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Estatura</span><span class="player-stat-value">1.80 m</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Edad</span><span class="player-stat-value">28 años</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Años en equipo</span><span class="player-stat-value">5 años</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Ciudad</span><span class="player-stat-value">La Piedad, Michoacán</span></div>
+                    </div>
+                </div>
+                <div class="player-right"><div class="player-photo"><img src="images/team/Dario.png" alt="Daria"></div></div>
+            </div>
+            <div class="player-card js-player" data-index="1" tabindex="0" role="button" aria-label="Ver perfil de Emmanuel">
+                <div class="player-number-badge">7</div>
+                <div class="player-left">
+                    <div class="player-name">Emmanuel</div>
+                    <div class="player-position">Escolta</div>
+                    <div class="player-stats">
+                        <div class="player-stat"><span class="player-stat-label">Peso</span><span class="player-stat-value">85 kg</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Estatura</span><span class="player-stat-value">1.79 m</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Edad</span><span class="player-stat-value">35 años</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Años en equipo</span><span class="player-stat-value">2 años</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Ciudad</span><span class="player-stat-value">Penjamo, Gto</span></div>
+                    </div>
+                </div>
+                <div class="player-right"><div class="player-photo"><img src="images/team/Emmanuel.png" alt="Emmanuel"></div></div>
+            </div>
+            <div class="player-card js-player" data-index="2" tabindex="0" role="button" aria-label="Ver perfil de Ivan Diaz">
+                <div class="player-number-badge">23</div>
+                <div class="player-left">
+                    <div class="player-name">Ivan Diaz</div>
+                    <div class="player-position">Alero</div>
+                    <div class="player-stats">
+                        <div class="player-stat"><span class="player-stat-label">Peso</span><span class="player-stat-value">110 kg</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Estatura</span><span class="player-stat-value">1.80 m</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Edad</span><span class="player-stat-value">45 años</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Años en equipo</span><span class="player-stat-value">1 años</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Ciudad</span><span class="player-stat-value">La Piedad , Mich</span></div>
+                    </div>
+                </div>
+                <div class="player-right"><div class="player-photo"><img src="images/team/Ivan.png" alt="Ivan Diaz"></div></div>
+            </div>
+            <div class="player-card js-player" data-index="3" tabindex="0" role="button" aria-label="Ver perfil de José Ricardo Vázquez Jiménez">
+                <div class="player-number-badge">32</div>
+                <div class="player-left">
+                    <div class="player-name">José Ricardo Vázquez Jiménez</div>
+                    <div class="player-position">Ala-Pívot</div>
+                    <div class="player-stats">
+                        <div class="player-stat"><span class="player-stat-label">Peso</span><span class="player-stat-value">92 kg</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Estatura</span><span class="player-stat-value">1.86 m</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Edad</span><span class="player-stat-value">39 años</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Años en equipo</span><span class="player-stat-value">12 años</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Ciudad</span><span class="player-stat-value">La Piedad , Mich</span></div>
+                    </div>
+                </div>
+                <div class="player-right"><div class="player-photo"><img src="images/team/Ric.png" alt="José Ricardo Vázquez Jiménez"></div></div>
+            </div>
+            <div class="player-card js-player" data-index="4" tabindex="0" role="button" aria-label="Ver perfil de Jorge">
+                <div class="player-number-badge">55</div>
+                <div class="player-left">
+                    <div class="player-name">Jorge</div>
+                    <div class="player-position">Pívot</div>
+                    <div class="player-stats">
+                        <div class="player-stat"><span class="player-stat-label">Peso</span><span class="player-stat-value">103 kg</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Estatura</span><span class="player-stat-value">1.77 m</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Edad</span><span class="player-stat-value">28 años</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Años en equipo</span><span class="player-stat-value">4 años</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Ciudad</span><span class="player-stat-value">La Piedad , Mich</span></div>
+                    </div>
+                </div>
+                <div class="player-right"><div class="player-photo"><img src="images/team/Jorge.png" alt="Jorge"></div></div>
+            </div>
+            <div class="player-card js-player" data-index="5" tabindex="0" role="button" aria-label="Ver perfil de Josue">
+                <div class="player-number-badge">5</div>
+                <div class="player-left">
+                    <div class="player-name">Josue</div>
+                    <div class="player-position">Base</div>
+                    <div class="player-stats">
+                        <div class="player-stat"><span class="player-stat-label">Peso</span><span class="player-stat-value">85 kg</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Estatura</span><span class="player-stat-value">1.78 m</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Edad</span><span class="player-stat-value">25 años</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Años en equipo</span><span class="player-stat-value">4 año</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Ciudad</span><span class="player-stat-value">La Piedad, Mich</span></div>
+                    </div>
+                </div>
+                <div class="player-right"><div class="player-photo"><img src="images/team/Josue.png" alt="Josue"></div></div>
+            </div>
+            <div class="player-card js-player" data-index="6" tabindex="0" role="button" aria-label="Ver perfil de Mauricio Zavala">
+                <div class="player-number-badge">15</div>
+                <div class="player-left">
+                    <div class="player-name">Mauricio Zavala</div>
+                    <div class="player-position">Escolta</div>
+                    <div class="player-stats">
+                        <div class="player-stat"><span class="player-stat-label">Peso</span><span class="player-stat-value">100 kg</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Estatura</span><span class="player-stat-value">1.87 m</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Edad</span><span class="player-stat-value">23 años</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Años en equipo</span><span class="player-stat-value">8 años</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Ciudad</span><span class="player-stat-value">La Piedad, Mich</span></div>
+                    </div>
+                </div>
+                <div class="player-right"><div class="player-photo"><img src="images/team/Mau.png" alt="Mauricio Zavala"></div></div>
+            </div>
+            <div class="player-card js-player" data-index="7" tabindex="0" role="button" aria-label="Ver perfil de Nicolas Ruano">
+                <div class="player-number-badge">42</div>
+                <div class="player-left">
+                    <div class="player-name">Nicolas Ruano</div>
+                    <div class="player-position">Ala-Pívot</div>
+                    <div class="player-stats">
+                        <div class="player-stat"><span class="player-stat-label">Peso</span><span class="player-stat-value">98 kg</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Estatura</span><span class="player-stat-value">1.85 m</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Edad</span><span class="player-stat-value">39 años</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Años en equipo</span><span class="player-stat-value">8 años</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Ciudad</span><span class="player-stat-value">La Piedad, Mich.</span></div>
+                    </div>
+                </div>
+                <div class="player-right"><div class="player-photo"><img src="images/team/Nico.png" alt="Nicolas Ruano"></div></div>
+            </div>
+            <div class="player-card js-player" data-index="8" tabindex="0" role="button" aria-label="Ver perfil de Danniel">
+                <div class="player-number-badge">9</div>
+                <div class="player-left">
+                    <div class="player-name">Danniel</div>
+                    <div class="player-position">Ala derecha</div>
+                    <div class="player-stats">
+                        <div class="player-stat"><span class="player-stat-label">Peso</span><span class="player-stat-value">80 kg</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Estatura</span><span class="player-stat-value">1.82 m</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Edad</span><span class="player-stat-value">36 años</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Años en equipo</span><span class="player-stat-value">4 años</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Ciudad</span><span class="player-stat-value">Irapuato, Gto.</span></div>
+                    </div>
+                </div>
+                <div class="player-right"><div class="player-photo"><img src="images/team/Dani.png" alt="Danniel"></div></div>
+            </div>
+            <div class="player-card js-player" data-index="9" tabindex="0" role="button" aria-label="Ver perfil de Esteban">
+                <div class="player-number-badge">11</div>
+                <div class="player-left">
+                    <div class="player-name">Esteban</div>
+                    <div class="player-position">Alero</div>
+                    <div class="player-stats">
+                        <div class="player-stat"><span class="player-stat-label">Peso</span><span class="player-stat-value">80 kg</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Estatura</span><span class="player-stat-value">1.85 m</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Edad</span><span class="player-stat-value">26 años</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Años en equipo</span><span class="player-stat-value">3 años</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Ciudad</span><span class="player-stat-value">La Piedad, Mich.</span></div>
+                    </div>
+                </div>
+                <div class="player-right"><div class="player-photo"><img src="images/team/Pollo.png" alt="Esteban"></div></div>
+            </div>
+            <div class="player-card js-player" data-index="10" tabindex="0" role="button" aria-label="Ver perfil de Rfael Corona">
+                <div class="player-number-badge">21</div>
+                <div class="player-left">
+                    <div class="player-name">Rafael Corona</div>
+                    <div class="player-position">Pívot</div>
+                    <div class="player-stats">
+                        <div class="player-stat"><span class="player-stat-label">Peso</span><span class="player-stat-value">75 kg</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Estatura</span><span class="player-stat-value">1.75 m</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Edad</span><span class="player-stat-value">43 años</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Años en equipo</span><span class="player-stat-value">5 años</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Ciudad</span><span class="player-stat-value">Morelia, Mich.</span></div>
+                    </div>
+                </div>
+                <div class="player-right"><div class="player-photo"><img src="images/team/Rafa.png" alt="Rfael Corona"></div></div>
+            </div>
+            <div class="player-card js-player" data-index="11" tabindex="0" role="button" aria-label="Ver perfil de Ethan">
+                <div class="player-number-badge">3</div>
+                <div class="player-left">
+                    <div class="player-name">Ethan</div>
+                    <div class="player-position">Escolta</div>
+                    <div class="player-stats">
+                        <div class="player-stat"><span class="player-stat-label">Peso</span><span class="player-stat-value">75 kg</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Estatura</span><span class="player-stat-value">1.78 m</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Edad</span><span class="player-stat-value">20 años</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Años en equipo</span><span class="player-stat-value">1 año</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Ciudad</span><span class="player-stat-value">La Piedad, Mich.</span></div>
+                    </div>
+                </div>
+                <div class="player-right"><div class="player-photo"><img src="images/team/Ethan.png" alt="Ethan"></div></div>
+            </div>
+            <div class="player-card js-player" data-index="12" tabindex="0" role="button" aria-label="Ver perfil de Pablo">
+                <div class="player-number-badge">8</div>
+                <div class="player-left">
+                    <div class="player-name">Pablo</div>
+                    <div class="player-position">Poste central</div>
+                    <div class="player-stats">
+                        <div class="player-stat"><span class="player-stat-label">Peso</span><span class="player-stat-value">95 kg</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Estatura</span><span class="player-stat-value">1.90 m</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Edad</span><span class="player-stat-value">27 años</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Años en equipo</span><span class="player-stat-value">8 años</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Ciudad</span><span class="player-stat-value">La Piedad, Mich.</span></div>
+                    </div>
+                </div>
+                <div class="player-right"><div class="player-photo"><img src="images/team/Pablo.png" alt="Pablo"></div></div>
+            </div>
+            <div class="player-card js-player" data-index="13" tabindex="0" role="button" aria-label="Ver perfil de Patiño">
+                <div class="player-number-badge">17</div>
+                <div class="player-left">
+                    <div class="player-name">Patiño</div>
+                    <div class="player-position">Ala-Pívot</div>
+                    <div class="player-stats">
+                        <div class="player-stat"><span class="player-stat-label">Peso</span><span class="player-stat-value">94 kg</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Estatura</span><span class="player-stat-value">1.89 m</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Edad</span><span class="player-stat-value">46 años</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Años en equipo</span><span class="player-stat-value">1 años</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Ciudad</span><span class="player-stat-value">La Piedad, Mich.</span></div>
+                    </div>
+                </div>
+                <div class="player-right"><div class="player-photo"><img src="images/team/Patino.png" alt="Patiño"></div></div>
+            </div>
+            <div class="player-card coach-card js-player" data-index="14" tabindex="0" role="button" aria-label="Ver perfil de Omar Elorza, jugador y head coach, dorsal 27">
+                <div class="coach-flag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 01-10 0V4z"/></svg>Coach · Jugador</div>
+                <div class="player-number-badge" aria-hidden="true">27</div>
+                <div class="player-left" style="padding-top: 2rem;">
+                    <div class="player-name">Omar Elorza</div>
+                    <div class="dual-roles"><span class="role-pill player">Base · #27</span><span class="role-pill coach">Head Coach</span></div>
+                    <div class="player-stats">
+                        <div class="player-stat"><span class="player-stat-label">Peso</span><span class="player-stat-value">88 kg</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Estatura</span><span class="player-stat-value">1.84 m</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Edad</span><span class="player-stat-value">42 años</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Años en equipo</span><span class="player-stat-value">11 años</span></div>
+                        <div class="player-stat"><span class="player-stat-label">Ciudad</span><span class="player-stat-value">La Piedad, Mich.</span></div>
+                    </div>
+                </div>
+                <div class="player-right"><div class="player-photo"><img src="images/team/Omar.png" alt="Omar Elorza"></div></div>
+            </div>
+        </div>
+    </section>
+
+    <div class="player-modal" id="playerModal" role="dialog" aria-modal="true" aria-labelledby="modalName" aria-hidden="true">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose" aria-label="Cerrar perfil">×</button>
+            <div class="modal-header">
+                <div class="modal-circle"><div class="modal-number" id="modalNumber">10</div></div>
+                <div class="modal-name" id="modalName">Santiago Rivera</div>
+                <div class="modal-position" id="modalPosition">Base</div>
+            </div>
+            <div class="modal-body">
+                <div class="modal-bio"><span class="modal-bio-label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.5-6.5 8-6.5s8 2.5 8 6.5"/></svg>Sobre el jugador</span><p id="modalBio">Perfil del jugador.</p></div>
+                <div class="stat-row"><span class="stat-label">Edad</span><span class="stat-value" id="modalAge">24 años</span></div>
+                <div class="stat-row"><span class="stat-label">Altura</span><span class="stat-value" id="modalHeight">1.85 m</span></div>
+                <div class="stat-row"><span class="stat-label">Peso</span><span class="stat-value" id="modalWeight">80 kg</span></div>
+                <div class="stat-row"><span class="stat-label">Puntos por Partido</span><span class="stat-value" id="modalPoints">18.5</span></div>
+                <div class="stat-row"><span class="stat-label">Asistencias</span><span class="stat-value" id="modalAssists">7.2</span></div>
+                <div class="stat-row"><span class="stat-label">Rebotes</span><span class="stat-value" id="modalRebounds">3.8</span></div>
+            </div>
+        </div>
+    </div>
+
+    <section id="historia" class="history-section" aria-labelledby="historia-title">
+        <div class="history-inner">
+            <span class="section-kicker">Desde 2014 · Capítulo a capítulo</span>
+            <h2 id="historia-title" class="section-title" style="color:#fff;">Nuestra <em>Historia</em></h2>
+            <p class="history-hook" aria-hidden="true">2014 <span>→ 2026</span></p>
+            <p class="history-lead">De un sueño entre amigos a campeones. Cada temporada escribió un capítulo: así se construyó la familia Thunders.</p>
+            <div class="history-stats" role="list" aria-label="Cifras del club">
+                <div class="hstat" role="listitem"><b>12<em>+</em></b><span>Años de historia</span></div>
+                <div class="hstat" role="listitem"><b>3<em>×</em></b><span>Títulos oficiales</span></div>
+                <div class="hstat" role="listitem"><b>1<em>★</em></b><span>Comunidad única</span></div>
+            </div>
+            <ol class="timeline">
+                <li class="t-item">
+                    <span class="t-dot" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M12 6v6l4 2"/></svg></span>
+                    <div class="t-year">2014 · Capítulo 1 — Nacimiento del equipo</div>
+                    <div class="t-card"><h3>Nacimiento del equipo</h3><p>El inicio de la aventura Thunder. Un grupo de amigos decide formar un equipo con la ilusión de competir y disfrutar del fútbol.</p></div>
+                </li>
+                <li class="t-item">
+                    <span class="t-dot" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M12 6v6l4 2"/></svg></span>
+                    <div class="t-year">2015 · Capítulo 2 — Nueva dirección</div>
+                    <div class="t-card"><h3>Nueva dirección</h3><p>El equipo toma un nuevo rumbo con cambios en la dirección y la incorporación de nuevos talentos, fortaleciendo la estructura del club.</p></div>
+                </li>
+                <li class="t-item">
+                    <span class="t-dot" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 01-10 0V4z"/></svg></span>
+                    <div class="t-year">2015 · Capítulo 3 — El primer campeonato</div>
+                    <div class="t-card"><h3>Campeanato liga La Piedad segunda fuerza</h3><p>La mejor temporada hasta entonces. El equipo demuestra que puede pelear cada partido y sienta las bases del ciclo ganador.</p></div>
+                </li>
+                <li class="t-item">
+                    <span class="t-dot" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 01-10 0V4z"/></svg></span>
+                    <div class="t-year">2022 · Capítulo 4 — Primer título primera fuerza</div>
+                    <div class="t-card"><h3>Campeones de liga La Piedad primera fuerza</h3><p>Primer título el liga de primera. La confirmación de que el trabajo en equipo y la disciplina dan resultados.</p></div>
+                </li>
+                <li class="t-item">
+                    <span class="t-dot" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 01-10 0V4z"/></svg></span>
+                    <div class="t-year">2024 · Capítulo 5 — Segundo titulo primera fuerza</div>
+                    <div class="t-card"><h3>Campeones de liga La Piedad primera fuerza</h3><p>Victoria histórica en tiempo extra. El partido que todavía canta la afición en cada jornada en Arena Central.</p></div>
+                </li>
+                <li class="t-item">
+                    <span class="t-dot" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg></span>
+                    <div class="t-year">2025 · Capítulo 6 — Segundo lugar primera fuerza</div>
+                    <div class="t-card climax"><h3>Campeones de liga La Piedad primera fuerza <span class="tag">Subcampeones</span></h3><p>Se tuvo muy buena temporada y se llego a la final, la final estuvo muy reñida pero se perdio por un total de 4 puntos, definitivamente dimos todo en cancha pero el equipo tuvo un rendimiento mayor ese día.</p></div>
+                </li>
+            </ol>
+            <blockquote class="history-quote">
+                <p>“No somos solo un equipo: somos una comunidad que nunca deja de creer.”</p>
+                <cite>— Filosofía Thunders · Trabajo, disciplina y mejora continua</cite>
+            </blockquote>
+        </div>
+    </section>
+
+    <section id="partidos" class="block">
+        <span class="section-kicker">Calendario y resultados</span>
+        <h2 class="section-title">Próximos <em>Partidos</em></h2>
+        <p class="section-sub">Nos vemos en la duela — y así quedaron los últimos tres.</p>
+        <div class="matches-grid">
+            <div class="match-card next">
+                <div class="match-tag">Siguiente</div>
+                <div class="match-date"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/></svg> 05 de Octubre 2026</div>
+                <div class="match-teams">
+                    <div class="team"><div class="team-logo red">T</div><div class="team-name">Thunders</div></div>
+                    <div class="vs">VS</div>
+                    <div class="team"><div class="team-logo">R</div><div class="team-name">Miami</div></div>
+                </div>
+                <div class="match-venue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 21h18M5 21V10l7-6 7 6v11M9 21v-4h6v4"/></svg> Unidad de Abajo · 21:00 hrs</div>
+            </div>
+            <div class="match-card won">
+                <div class="match-tag won">Victoria</div>
+                <div class="match-date"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/></svg> 02 de Octubre 2026 · Final</div>
+                <div class="match-teams">
+                    <div class="team"><div class="team-logo">E</div><div class="team-name">Miami</div></div>
+                    <div class="match-score" role="status" aria-label="Victoria Thunders 103 a 90 sobre Miami">103&nbsp;–&nbsp;90</div>
+                    <div class="team winner"><div class="team-logo red">T</div><div class="team-name">Thunders</div></div>
+                </div>
+                <div class="match-result">Thunders 103 – Miami 90</div>
+                <div class="match-venue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 21h18M5 21V10l7-6 7 6v11M9 21v-4h6v4"/></svg> Unidad de Abajo · 20:00 hrs</div>
+            </div>
+            <div class="match-card won">
+                <div class="match-tag won">Victoria</div>
+                <div class="match-date"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/></svg> 5 de Marzo 2026 · Final</div>
+                <div class="match-teams">
+                    <div class="team winner"><div class="team-logo red">T</div><div class="team-name">Thunders</div></div>
+                    <div class="match-score" role="status" aria-label="Victoria Thunders 98 a 84 sobre Rebels">98&nbsp;–&nbsp;84</div>
+                    <div class="team"><div class="team-logo">L</div><div class="team-name">Rebels</div></div>
+                </div>
+                <div class="match-result">Thunders 98 – Rebels 84</div>
+                <div class="match-venue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 21h18M5 21V10l7-6 7 6v11M9 21v-4h6v4"/></svg> Unidad de Abajo · 21:00 hrs</div>
+            </div>
+            <div class="match-card won">
+                <div class="match-tag won">Victoria</div>
+                <div class="match-date"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/></svg> 12 de Marzo 2026 · Final</div>
+                <div class="match-teams">
+                    <div class="team"><div class="team-logo">A</div><div class="team-name">Rebels</div></div>
+                    <div class="match-score" role="status" aria-label="Victoria Thunders 112 a 101 sobre Rebels">112&nbsp;–&nbsp;101</div>
+                    <div class="team winner"><div class="team-logo red">T</div><div class="team-name">Thunders</div></div>
+                </div>
+                <div class="match-result">Thunders 112 – Rebels 101</div>
+                <div class="match-venue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 21h18M5 21V10l7-6 7 6v11M9 21v-4h6v4"/></svg> Unidad de Abajo · 21:00 hrs</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeria" class="block" aria-labelledby="galeria-title">
+        <span class="section-kicker">En la duela</span>
+        <h2 id="galeria-title" class="section-title">Galería por <em>Temporada</em></h2>
+        <p class="section-sub">Cada carpeta es una galería: desliza el carrusel o abre una foto en grande.</p>
+        <div class="albums" id="albums">
+        <article class="album" data-album="2018">
+            <div class="album-head">
+                <span class="album-year">2018</span>
+                <div class="album-titles"><h3>Orígenes</h3><p>3 piezas</p></div>
+                <span class="album-count" role="status">1 / 3</span>
+            </div>
+            <div class="car few">
+                <button type="button" class="car-btn prev" aria-label="Fotos anteriores de Orígenes">‹</button>
+                <div class="car-track">
+                <button type="button" class="car-slide" data-full="images/photos/2018/IMG_0168.JPG" aria-label="Ver foto: Orígenes, foto 1 de 3">
+                    <img src="images/photos/2018/IMG_0168.JPG" alt="Orígenes, foto 1 de 3" loading="lazy" decoding="async">
+                </button>
+                <button type="button" class="car-slide" data-full="images/photos/2018/IMG_1701.JPG" aria-label="Ver foto: Orígenes, foto 2 de 3">
+                    <img src="images/photos/2018/IMG_1701.JPG" alt="Orígenes, foto 2 de 3" loading="lazy" decoding="async">
+                </button>
+                <button type="button" class="car-slide" data-full="images/photos/2018/IMG_1703.JPG" aria-label="Ver foto: Orígenes, foto 3 de 3">
+                    <img src="images/photos/2018/IMG_1703.JPG" alt="Orígenes, foto 3 de 3" loading="lazy" decoding="async">
+                </button>
+                </div>
+                <button type="button" class="car-btn next" aria-label="Foto siguiente">›</button>
+            </div>
+            <div class="car-dots" aria-hidden="true"></div>
+        </article>
+        <article class="album" data-album="2019">
+            <div class="album-head">
+                <span class="album-year">2019</span>
+                <div class="album-titles"><h3>Creciendo</h3><p>3 piezas</p></div>
+                <span class="album-count" role="status">1 / 3</span>
+            </div>
+            <div class="car few">
+                <button type="button" class="car-btn prev" aria-label="Fotos anteriores de Creciendo">‹</button>
+                <div class="car-track">
+                <button type="button" class="car-slide" data-full="images/photos/2019/AJNS9532.JPG" aria-label="Ver foto: Creciendo, foto 1 de 3">
+                    <img src="images/photos/2019/AJNS9532.JPG" alt="Creciendo, foto 1 de 3" loading="lazy" decoding="async">
+                </button>
+                <button type="button" class="car-slide" data-full="images/photos/2019/IMG_1782.JPG" aria-label="Ver foto: Creciendo, foto 2 de 3">
+                    <img src="images/photos/2019/IMG_1782.JPG" alt="Creciendo, foto 2 de 3" loading="lazy" decoding="async">
+                </button>
+                <button type="button" class="car-slide" data-full="images/photos/2019/QRYZ1233.JPG" aria-label="Ver foto: Creciendo, foto 3 de 3">
+                    <img src="images/photos/2019/QRYZ1233.JPG" alt="Creciendo, foto 3 de 3" loading="lazy" decoding="async">
+                </button>
+                </div>
+                <button type="button" class="car-btn next" aria-label="Foto siguiente">›</button>
+            </div>
+            <div class="car-dots" aria-hidden="true"></div>
+        </article>
+        <article class="album" data-album="2024 · Ene">
+            <div class="album-head">
+                <span class="album-year">2024 · Ene</span>
+                <div class="album-titles"><h3>Finales de enero</h3><p>2 piezas</p></div>
+                <span class="album-count" role="status">1 / 2</span>
+            </div>
+            <p class="album-note">Las fotos en formato HEIC no se muestran en web.</p>
+            <div class="car few">
+                <button type="button" class="car-btn prev" aria-label="Fotos anteriores de Finales de enero">‹</button>
+                <div class="car-track">
+                <button type="button" class="car-slide" data-full="images/photos/2024%20Enero%20Finales/IMG_3139.jpg" aria-label="Ver foto: Finales de enero, foto 1 de 2">
+                    <img src="images/photos/2024%20Enero%20Finales/IMG_3139.jpg" alt="Finales de enero, foto 1 de 2" loading="lazy" decoding="async">
+                </button>
+                <button type="button" class="car-slide" data-full="images/photos/2024%20Enero%20Finales/IMG_3141.JPG" aria-label="Ver foto: Finales de enero, foto 2 de 2">
+                    <img src="images/photos/2024%20Enero%20Finales/IMG_3141.JPG" alt="Finales de enero, foto 2 de 2" loading="lazy" decoding="async">
+                </button>
+                </div>
+                <button type="button" class="car-btn next" aria-label="Foto siguiente">›</button>
+            </div>
+            <div class="car-dots" aria-hidden="true"></div>
+        </article>
+        <article class="album" data-album="2024 · Oct">
+            <div class="album-head">
+                <span class="album-year">2024 · Oct</span>
+                <div class="album-titles"><h3>Finales de octubre</h3><p>8 piezas</p></div>
+                <span class="album-count" role="status">1 / 8</span>
+            </div>
+            <div class="car">
+                <button type="button" class="car-btn prev" aria-label="Fotos anteriores de Finales de octubre">‹</button>
+                <div class="car-track">
+                <button type="button" class="car-slide" data-full="images/photos/2024%20Octubre%20Finales/PHOTO-2024-10-04-10-09-36.jpg" aria-label="Ver foto: Finales de octubre, foto 1 de 8">
+                    <img src="images/photos/2024%20Octubre%20Finales/PHOTO-2024-10-04-10-09-36.jpg" alt="Finales de octubre, foto 1 de 8" loading="lazy" decoding="async">
+                </button>
+                <button type="button" class="car-slide" data-full="images/photos/2024%20Octubre%20Finales/PHOTO-2024-10-04-10-09-37.jpg" aria-label="Ver foto: Finales de octubre, foto 2 de 8">
+                    <img src="images/photos/2024%20Octubre%20Finales/PHOTO-2024-10-04-10-09-37.jpg" alt="Finales de octubre, foto 2 de 8" loading="lazy" decoding="async">
+                </button>
+                <button type="button" class="car-slide" data-full="images/photos/2024%20Octubre%20Finales/PHOTO-2024-10-05-14-29-07.jpg" aria-label="Ver foto: Finales de octubre, foto 3 de 8">
+                    <img src="images/photos/2024%20Octubre%20Finales/PHOTO-2024-10-05-14-29-07.jpg" alt="Finales de octubre, foto 3 de 8" loading="lazy" decoding="async">
+                </button>
+                <button type="button" class="car-slide" data-full="images/photos/2024%20Octubre%20Finales/PHOTO-2024-10-05-14-29-18.jpg" aria-label="Ver foto: Finales de octubre, foto 4 de 8">
+                    <img src="images/photos/2024%20Octubre%20Finales/PHOTO-2024-10-05-14-29-18.jpg" alt="Finales de octubre, foto 4 de 8" loading="lazy" decoding="async">
+                </button>
+                <button type="button" class="car-slide" data-full="images/photos/2024%20Octubre%20Finales/PHOTO-2024-10-05-14-29-19.jpg" aria-label="Ver foto: Finales de octubre, foto 5 de 8">
+                    <img src="images/photos/2024%20Octubre%20Finales/PHOTO-2024-10-05-14-29-19.jpg" alt="Finales de octubre, foto 5 de 8" loading="lazy" decoding="async">
+                </button>
+                <button type="button" class="car-slide" data-full="images/photos/2024%20Octubre%20Finales/PHOTO-2024-10-05-14-29-45.jpg" aria-label="Ver foto: Finales de octubre, foto 6 de 8">
+                    <img src="images/photos/2024%20Octubre%20Finales/PHOTO-2024-10-05-14-29-45.jpg" alt="Finales de octubre, foto 6 de 8" loading="lazy" decoding="async">
+                </button>
+                <button type="button" class="car-slide" data-full="images/photos/2024%20Octubre%20Finales/PHOTO-2024-10-05-14-29-46.jpg" aria-label="Ver foto: Finales de octubre, foto 7 de 8">
+                    <img src="images/photos/2024%20Octubre%20Finales/PHOTO-2024-10-05-14-29-46.jpg" alt="Finales de octubre, foto 7 de 8" loading="lazy" decoding="async">
+                </button>
+                <button type="button" class="car-slide" data-full="images/photos/2024%20Octubre%20Finales/PHOTO-2024-10-05-14-29-48.jpg" aria-label="Ver foto: Finales de octubre, foto 8 de 8">
+                    <img src="images/photos/2024%20Octubre%20Finales/PHOTO-2024-10-05-14-29-48.jpg" alt="Finales de octubre, foto 8 de 8" loading="lazy" decoding="async">
+                </button>
+                </div>
+                <button type="button" class="car-btn next" aria-label="Foto siguiente">›</button>
+            </div>
+            <div class="car-dots" aria-hidden="true"></div>
+        </article>
+        <article class="album" data-album="2025">
+            <div class="album-head">
+                <span class="album-year">2025</span>
+                <div class="album-titles"><h3>Temporada 2025</h3><p>6 piezas</p></div>
+                <span class="album-count" role="status">1 / 6</span>
+            </div>
+            <div class="car">
+                <button type="button" class="car-btn prev" aria-label="Fotos anteriores de Temporada 2025">‹</button>
+                <div class="car-track">
+                <button type="button" class="car-slide" data-full="images/photos/2025/370ed2ba-74cb-4d71-8716-94796eca6fd3.JPG" aria-label="Ver foto: Temporada 2025, foto 1 de 6">
+                    <img src="images/photos/2025/370ed2ba-74cb-4d71-8716-94796eca6fd3.JPG" alt="Temporada 2025, foto 1 de 6" loading="lazy" decoding="async">
+                </button>
+                <button type="button" class="car-slide" data-full="images/photos/2025/BXJU2988.JPG" aria-label="Ver foto: Temporada 2025, foto 2 de 6">
+                    <img src="images/photos/2025/BXJU2988.JPG" alt="Temporada 2025, foto 2 de 6" loading="lazy" decoding="async">
+                </button>
+                <button type="button" class="car-slide" data-full="images/photos/2025/LKAA7132.JPG" aria-label="Ver foto: Temporada 2025, foto 3 de 6">
+                    <img src="images/photos/2025/LKAA7132.JPG" alt="Temporada 2025, foto 3 de 6" loading="lazy" decoding="async">
+                </button>
+                <button type="button" class="car-slide" data-full="images/photos/2025/NHTO4439.JPG" aria-label="Ver foto: Temporada 2025, foto 4 de 6">
+                    <img src="images/photos/2025/NHTO4439.JPG" alt="Temporada 2025, foto 4 de 6" loading="lazy" decoding="async">
+                </button>
+                <button type="button" class="car-slide" data-full="images/photos/2025/WCGJ5692.JPG" aria-label="Ver foto: Temporada 2025, foto 5 de 6">
+                    <img src="images/photos/2025/WCGJ5692.JPG" alt="Temporada 2025, foto 5 de 6" loading="lazy" decoding="async">
+                </button>
+                <button type="button" class="car-slide" data-full="images/photos/2025/aa7d8968-4d26-4450-92c1-42e26a218197.JPG" aria-label="Ver foto: Temporada 2025, foto 6 de 6">
+                    <img src="images/photos/2025/aa7d8968-4d26-4450-92c1-42e26a218197.JPG" alt="Temporada 2025, foto 6 de 6" loading="lazy" decoding="async">
+                </button>
+                </div>
+                <button type="button" class="car-btn next" aria-label="Foto siguiente">›</button>
+            </div>
+            <div class="car-dots" aria-hidden="true"></div>
+        </article>
+        <article class="album" data-album="Varias">
+            <div class="album-head">
+                <span class="album-year">Varias</span>
+                <div class="album-titles"><h3>Postales</h3><p>12 piezas</p></div>
+                <span class="album-count" role="status">1 / 12</span>
+            </div>
+            <div class="car">
+                <button type="button" class="car-btn prev" aria-label="Fotos anteriores de Postales">‹</button>
+                <div class="car-track">
+                <button type="button" class="car-slide" data-full="images/photos/Varias/43785f10-af5e-44ea-8283-f80f9afbf2e9.JPG" aria-label="Ver foto: Postales, foto 1 de 12">
+                    <img src="images/photos/Varias/43785f10-af5e-44ea-8283-f80f9afbf2e9.JPG" alt="Postales, foto 1 de 12" loading="lazy" decoding="async">
+                </button>
+                <button type="button" class="car-slide" data-full="images/photos/Varias/BPQL8910.JPG" aria-label="Ver foto: Postales, foto 2 de 12">
+                    <img src="images/photos/Varias/BPQL8910.JPG" alt="Postales, foto 2 de 12" loading="lazy" decoding="async">
+                </button>
+                <button type="button" class="car-slide" data-full="images/photos/Varias/IMG_4619.JPG" aria-label="Ver foto: Postales, foto 3 de 12">
+                    <img src="images/photos/Varias/IMG_4619.JPG" alt="Postales, foto 3 de 12" loading="lazy" decoding="async">
+                </button>
+                <button type="button" class="car-slide" data-full="images/photos/Varias/IMG_4621.JPG" aria-label="Ver foto: Postales, foto 4 de 12">
+                    <img src="images/photos/Varias/IMG_4621.JPG" alt="Postales, foto 4 de 12" loading="lazy" decoding="async">
+                </button>
+                <button type="button" class="car-slide" data-full="images/photos/Varias/IMG_4622.JPG" aria-label="Ver foto: Postales, foto 5 de 12">
+                    <img src="images/photos/Varias/IMG_4622.JPG" alt="Postales, foto 5 de 12" loading="lazy" decoding="async">
+                </button>
+                <button type="button" class="car-slide" data-full="images/photos/Varias/IMG_6699.JPG" aria-label="Ver foto: Postales, foto 6 de 12">
+                    <img src="images/photos/Varias/IMG_6699.JPG" alt="Postales, foto 6 de 12" loading="lazy" decoding="async">
+                </button>
+                <button type="button" class="car-slide" data-full="images/photos/Varias/QGJR3524.JPG" aria-label="Ver foto: Postales, foto 7 de 12">
+                    <img src="images/photos/Varias/QGJR3524.JPG" alt="Postales, foto 7 de 12" loading="lazy" decoding="async">
+                </button>
+                <button type="button" class="car-slide" data-full="images/photos/Varias/b997640f-8aa8-4a11-9d4d-1566cfba0d55.JPG" aria-label="Ver foto: Postales, foto 8 de 12">
+                    <img src="images/photos/Varias/b997640f-8aa8-4a11-9d4d-1566cfba0d55.JPG" alt="Postales, foto 8 de 12" loading="lazy" decoding="async">
+                </button>
+                <button type="button" class="car-slide" data-full="images/photos/Varias/c8a36b08-d5f5-4bfb-90ce-fac9cf87e1ec.JPG" aria-label="Ver foto: Postales, foto 9 de 12">
+                    <img src="images/photos/Varias/c8a36b08-d5f5-4bfb-90ce-fac9cf87e1ec.JPG" alt="Postales, foto 9 de 12" loading="lazy" decoding="async">
+                </button>
+                <button type="button" class="car-slide" data-full="images/photos/Varias/ed9d0654-64b4-4c6f-8ef3-08843e5771d3.JPG" aria-label="Ver foto: Postales, foto 10 de 12">
+                    <img src="images/photos/Varias/ed9d0654-64b4-4c6f-8ef3-08843e5771d3.JPG" alt="Postales, foto 10 de 12" loading="lazy" decoding="async">
+                </button>
+                <button type="button" class="car-slide" data-full="images/photos/Varias/ef08d37f-dacb-47fa-8994-60e65c4c914e.JPG" aria-label="Ver foto: Postales, foto 11 de 12">
+                    <img src="images/photos/Varias/ef08d37f-dacb-47fa-8994-60e65c4c914e.JPG" alt="Postales, foto 11 de 12" loading="lazy" decoding="async">
+                </button>
+                <button type="button" class="car-slide" data-full="images/photos/Varias/f73ab419-93f1-4959-a01c-0ef8ac267582.JPG" aria-label="Ver foto: Postales, foto 12 de 12">
+                    <img src="images/photos/Varias/f73ab419-93f1-4959-a01c-0ef8ac267582.JPG" alt="Postales, foto 12 de 12" loading="lazy" decoding="async">
+                </button>
+                </div>
+                <button type="button" class="car-btn next" aria-label="Foto siguiente">›</button>
+            </div>
+            <div class="car-dots" aria-hidden="true"></div>
+        </article>
+        </div>
+    </section>
+
+    <section id="videos" class="vids" aria-labelledby="videos-title">
+        <div class="vids-inner">
+            <span class="section-kicker">Sala de video</span>
+            <h2 id="videos-title" class="section-title">Videos del <em style="color:var(--color-primary);font-style:normal;">Equipo</em></h2>
+            <p class="section-sub">Revive los partidos completos y las mejores jugadas.</p>
+            <div class="vplayer">
+                <div class="vstage">
+                    <video id="vMain" controls playsinline preload="metadata" src="images/photos/Videos/videoPartidoThunder2025-9-04.mp4" aria-label="Reproductor principal de videos"></video>
+                    <div class="vnow"><b id="vTitle">Partido completo — Thunders 2025</b><span id="vMeta">4 sep 2025 · Partido completo</span></div>
+                </div>
+                <div class="vlist" role="listbox" aria-label="Lista de videos">
+                    <button type="button" class="vitem on" role="option" aria-selected="true" data-src="images/photos/Videos/videoPartidoThunder2025-9-04.mp4" data-title="Partido completo — Thunders 2025" data-meta="4 sep 2025 · Partido completo">
+                        <span class="vthumb"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span class="vdur" data-dur>–:––</span></span>
+                        <span class="vmeta"><b>Partido completo — Thunders 2025</b><i>4 sep 2025</i></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visor de fotos" aria-hidden="true">
+        <div class="lightbox-box">
+            <button class="lightbox-close" id="lightboxClose" aria-label="Cerrar visor">×</button>
+            <button class="lightbox-nav prev" id="lightboxPrev" aria-label="Foto anterior">‹</button>
+            <img id="lightboxImg" src="" alt="">
+            <button class="lightbox-nav next" id="lightboxNext" aria-label="Foto siguiente">›</button>
+            <div class="lightbox-foot"><span id="lightboxCount" role="status">1 / 8</span><span id="lightboxCap"></span></div>
+        </div>
+    </div>
+
+    <section id="aficion" class="fans" aria-labelledby="aficion-title">
+        <div class="fans-inner">
+            <span class="section-kicker">Blog de la afición</span>
+            <h2 id="aficion-title" class="section-title">Muro de la <em style="color:var(--color-primary);font-style:normal;">Afición</em></h2>
+            <p class="section-sub">Escribe tu mensaje y aparece al instante en el muro. Los mensajes se guardan en este navegador.</p>
+            <div class="fans-layout">
+                <div class="fan-form-card">
+                    <h3>Publica tu mensaje</h3>
+                    <p>Comparte tu apoyo, crónica o foto verbal del partido.</p>
+                    <div class="form-error-summary" id="fanErrorSummary" role="alert" tabindex="-1" aria-labelledby="fanErrorTitle">
+                        <h4 id="fanErrorTitle">Hay un problema</h4>
+                        <ul id="fanErrorList"></ul>
+                    </div>
+                    <form id="fanForm" novalidate>
+                        <div class="field" id="fieldName">
+                            <label for="fanName">Tu nombre</label>
+                            <input type="text" id="fanName" name="name" maxlength="40" placeholder="Ej. Mariana G." autocomplete="name" required aria-describedby="fanNameError">
+                            <div class="field-error" id="fanNameError">Escribe tu nombre (mínimo 2 letras).</div>
+                        </div>
+                        <div class="field" id="fieldMsg">
+                            <label for="fanMsg">Tu mensaje</label>
+                            <textarea id="fanMsg" name="message" rows="4" maxlength="280" placeholder="Ej. El ambiente en Arena Central es único…" required aria-describedby="fanMsgError fanCharCount"></textarea>
+                            <div class="char-count" id="fanCharCount">0 / 280</div>
+                            <div class="field-error" id="fanMsgError">Escribe un mensaje de al menos 4 caracteres.</div>
+                        </div>
+                        <div class="field">
+                            <label id="ratingLabel">Tu calificación</label>
+                            <div class="rating-row" role="radiogroup" aria-labelledby="ratingLabel" id="fanRating">
+                                <button type="button" data-v="1" role="radio" aria-checked="false" aria-label="1 estrella">★</button>
+                                <button type="button" data-v="2" role="radio" aria-checked="false" aria-label="2 estrellas">★</button>
+                                <button type="button" data-v="3" role="radio" aria-checked="false" aria-label="3 estrellas">★</button>
+                                <button type="button" data-v="4" role="radio" aria-checked="false" aria-label="4 estrellas">★</button>
+                                <button type="button" data-v="5" role="radio" aria-checked="true" aria-label="5 estrellas" class="on">★</button>
+                            </div>
+                        </div>
+                        <input type="text" name="website" id="fanWebsite" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0;height:0;width:0;">
+                        <button class="btn-submit" type="submit">Publicar en el muro
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                        </button>
+                        <div class="form-ok" id="fanOk" role="status">¡Publicado! Tu mensaje ya está en el muro.</div>
+                    </form>
+                </div>
+                <div>
+                    <div class="wall-head">
+                        <span class="wall-count" id="wallCount">0 mensajes</span>
+                        <div class="wall-tools" role="group" aria-label="Orden del muro">
+                            <button type="button" id="sortNew" class="active">Recientes</button>
+                            <button type="button" id="sortTop">Destacados</button>
+                        </div>
+                    </div>
+                    <div class="fans-grid" id="fansWall" aria-live="polite" aria-label="Muro de mensajes de la afición"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-final">
+        <div class="cta-final-inner">
+            <h2>Vive la experiencia Thunders</h2>
+            <p>Únete a la familia. Partidos, comunidad y basketball de alto nivel.</p>
+            <a class="btn-white" href="#partidos">PROXIMOS PARTIDOS</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Thunders - Todos los derechos reservados</p>
+        <div class="social-links">
+            <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg></a>
+            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+            <a href="#" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17 3H7a4 4 0 00-4 4v10a4 4 0 004 4h10a4 4 0 004-4V7a4 4 0 00-4-4zm-3.5 13.5l-2.5-3.6-2.9 3.6H5.8l4.3-5.3-4-5.7h2.4l2.2 3.1 2.5-3.1h2.3l-3.8 4.8 4.2 6.2h-2.4z"/></svg></a>
+            <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="4"/><path d="M10.5 9.8v4.4L14.5 12l-4-2.2z" fill="currentColor"/></svg></a>
+        </div>
+    </footer>
+
+    <script src="app.js" defer></script>
+</body>
+</html>
