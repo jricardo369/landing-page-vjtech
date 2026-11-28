@@ -1,14 +1,14 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-MX">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Términos y Condiciones — VJTech</title>
-  <meta name="description" content="Términos y condiciones de VJTech: alcance de servicios, cotizaciones, pagos, tiempos de entrega, propiedad intelectual, cancelaciones y soporte." />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title data-i18n="terms.meta.title">Términos y Condiciones — VJTech</title>
+  <meta name="description" data-i18n-content="terms.meta.description" content="Términos y condiciones de VJTech: alcance de servicios, cotizaciones, pagos, tiempos de entrega, propiedad intelectual, cancelaciones y soporte." />
   <link rel="canonical" href="https://vjtech.mx/terminos.html" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
-  <meta name="robots" content="noindex, follow" />
-  <!-- CSP temporal vía meta (mover a headers nginx al desplegar en EC2) -->
+  <meta name="robots" content="index, follow" />
+  <!-- CSP vía meta (mover a headers nginx al desplegar en EC2) -->
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https:; form-action 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -20,117 +20,123 @@
   <link rel="manifest" href="manifest.json" />
   <meta name="theme-color" content="#0d0d0f" />
   <meta name="apple-mobile-web-app-title" content="VJTech" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
 </head>
 <body id="inicio">
+  <a class="skip-link btn primary" href="#contenido" data-i18n="common.skip">Saltar al contenido</a>
   <header class="nav" id="topNav">
-    <a class="brand" href="index.html#inicio" aria-label="VJTech inicio">
+    <a class="brand" href="index.html#inicio" aria-label="VJTech inicio" data-i18n-aria-label="common.nav.brand">
       <span class="logo-slot" aria-hidden="true">
-        <img src="logo.png" alt="VJTech" width="150" height="54" />
+        <img src="logo.png" alt="VJTech" width="1022" height="571" />
       </span>
     </a>
-    <nav class="links" aria-label="Principal">
-      <a href="index.html#inicio">Inicio</a>
-      <a href="index.html#servicios">Servicios</a>
-      <a href="index.html#contacto">Contacto</a>
+    <nav class="links" aria-label="Principal" data-i18n-aria-label="common.nav.main">
+      <a href="index.html#inicio" data-i18n="common.nav.home">Inicio</a>
+      <a href="index.html#servicios" data-i18n="common.nav.services">Servicios</a>
+      <a href="index.html#contacto" data-i18n="common.nav.contact">Contacto</a>
     </nav>
     <div class="actions">
-      <a class="btn primary" href="index.html#contacto">Cotizar ↗</a>
+      <a class="lang-btn" href="?lang=en" data-lang-toggle data-i18n="common.lang.short" data-i18n-aria-label="common.lang.switch" aria-label="Cambiar a inglés">EN</a>
+      <a class="btn primary" href="index.html#contacto" data-i18n="common.nav.quote">Cotizar ↗</a>
     </div>
-    <button class="menu" id="menuBtn" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <button class="menu" id="menuBtn" aria-controls="mobileMenu" aria-label="Abrir menú" aria-expanded="false" data-i18n-aria-label="common.nav.open">☰</button>
   </header>
-  <div class="mobile" id="mobileMenu">
-    <a href="index.html#inicio">Inicio</a>
-    <a href="index.html#servicios">Servicios</a>
-    <a href="index.html#contacto" class="btn primary">Cotizar ↗</a>
-  </div>
+  <nav class="mobile" id="mobileMenu" aria-label="Principal móvil" data-i18n-aria-label="common.nav.mobile">
+    <a href="index.html#inicio" data-i18n="common.nav.home">Inicio</a>
+    <a href="index.html#servicios" data-i18n="common.nav.services">Servicios</a>
+    <a href="index.html#contacto" class="btn primary" data-i18n="common.nav.quote">Cotizar ↗</a>
+  </nav>
 
-  <main>
+  <main id="contenido">
     <section class="hero hero-compact">
       <div class="hero-bg" aria-hidden="true"></div>
       <div class="hero-inner">
-        <p class="kicker">TÉRMINOS Y CONDICIONES DEL SERVICIO</p>
-        <h1>TÉRMINOS Y <em>CONDICIONES.</em></h1>
-        <p class="sub">Última actualización: 4 de octubre de 2026. Al solicitarnos una cotización o contratar un servicio, aceptas estos términos.</p>
+        <p class="kicker" data-i18n="terms.kicker">TÉRMINOS Y CONDICIONES DEL SERVICIO</p>
+        <h1><span data-i18n="terms.h1a">TÉRMINOS Y</span> <em data-i18n="terms.h1b">CONDICIONES.</em></h1>
+        <p class="sub" data-i18n="terms.sub">Última actualización: 4 de octubre de 2026. Al solicitar una cotización o contratar un servicio, te pedimos leer estos términos. El alcance final quedará reflejado en la cotización aceptada.</p>
       </div>
     </section>
 
     <section class="section legal">
-      <p class="label">CONTENIDO — LEE POR SECCIONES</p>
-      <nav class="toc" aria-label="Contenido de los términos">
-        <a href="#servicios">1 · Servicios</a>
-        <a href="#cotizaciones">2 · Cotizaciones y pagos</a>
-        <a href="#tiempos">3 · Tiempos de entrega</a>
-        <a href="#obligaciones">4 · Lo que necesitamos de ti</a>
-        <a href="#propiedad">5 · Propiedad intelectual</a>
-        <a href="#cancelaciones">6 · Cancelaciones</a>
-        <a href="#soporte">7 · Soporte y garantía</a>
-        <a href="#responsabilidad">8 · Responsabilidad</a>
-        <a href="#contacto-legal">9 · Contacto</a>
+      <p class="label" data-i18n="terms.label">CONTENIDO — LEE POR SECCIONES</p>
+      <nav class="toc" aria-label="Contenido de los términos" data-i18n-aria-label="terms.tocLabel">
+        <a href="#servicios" data-i18n="terms.toc.t1">1 · Servicios</a>
+        <a href="#cotizaciones" data-i18n="terms.toc.t2">2 · Cotizaciones y pagos</a>
+        <a href="#tiempos" data-i18n="terms.toc.t3">3 · Tiempos de entrega</a>
+        <a href="#obligaciones" data-i18n="terms.toc.t4">4 · Lo que necesitamos de ti</a>
+        <a href="#propiedad" data-i18n="terms.toc.t5">5 · Propiedad intelectual</a>
+        <a href="#cancelaciones" data-i18n="terms.toc.t6">6 · Cancelaciones</a>
+        <a href="#soporte" data-i18n="terms.toc.t7">7 · Soporte y garantía</a>
+        <a href="#responsabilidad" data-i18n="terms.toc.t8">8 · Responsabilidad</a>
+        <a href="#contacto-legal" data-i18n="terms.toc.t9">9 · Contacto</a>
       </nav>
 
       <article class="legal-body">
-        <h2 id="servicios">1 · Servicios</h2>
-        <p>VJTech ofrece desarrollo de páginas web, landing pages, páginas de presentación, invitaciones virtuales, hojas de presentación personal, apps móviles y sistemas web a medida. El alcance exacto de cada proyecto se define por escrito en la cotización aceptada: lo que está en la cotización es lo que entregamos.</p>
+        <h2 id="servicios" data-i18n="terms.s1.h">1 · Servicios</h2>
+        <p data-i18n="terms.s1.p">VJTech ofrece desarrollo de páginas web, landing pages, one-pages de presentación, invitaciones virtuales, apps móviles y sistemas web a medida. El alcance exacto de cada proyecto se define por escrito en la cotización aceptada: lo que está en la cotización es lo que entregamos.</p>
 
-        <h2 id="cotizaciones">2 · Cotizaciones y pagos</h2>
+        <h2 id="cotizaciones" data-i18n="terms.s2.h">2 · Cotizaciones y pagos</h2>
         <ul>
-          <li>Las cotizaciones tienen una vigencia de <strong>15 días naturales</strong>.</li>
-          <li>Los precios publicados (ej. Landing $4,999, Negocio Web $12,999) son puntos de partida y pueden ajustarse según el alcance final.</li>
-          <li>El trabajo inicia con un <strong>anticipo del 50%</strong>; el 50% restante se liquida contra entrega y publicación.</li>
-          <li>Los precios no incluyen dominio, hosting ni licencias de terceros, salvo que la cotización lo indique.</li>
+          <li data-i18n-html="terms.s2.li0">Las cotizaciones tienen una vigencia de <strong>15 días naturales</strong>.</li>
+          <li data-i18n="terms.s2.li1">Los precios publicados (ej. Landing desde $4,999, Negocio Web desde $12,999) son antes de IVA y puntos de partida; pueden ajustarse según el alcance final.</li>
+          <li data-i18n-html="terms.s2.li2">El trabajo inicia con un <strong>anticipo del 50%</strong>; el 50% restante se liquida contra entrega y publicación.</li>
+          <li data-i18n="terms.s2.li3">Los precios no incluyen dominio, hosting ni licencias de terceros, salvo que la cotización lo indique.</li>
         </ul>
 
-        <h2 id="tiempos">3 · Tiempos de entrega</h2>
-        <p>Los tiempos publicados son estimados (ej. landing de 5 a 7 días, invitaciones de 2 a 4 días) y corren a partir de que recibimos el anticipo <strong>y</strong> todo el material del cliente (textos finales, imágenes, accesos). Cada ronda de ajustes adicional fuera de las incluidas puede extender la entrega.</p>
+        <h2 id="tiempos" data-i18n="terms.s3.h">3 · Tiempos de entrega</h2>
+        <p data-i18n-html="terms.s3.p">Los tiempos publicados son estimados (ej. landing de 5 a 7 días, invitaciones de 2 a 4 días) y corren a partir de que recibimos el anticipo <strong>y</strong> todo el material del cliente (textos finales, imágenes, accesos). Cada ronda de ajustes adicional fuera de las incluidas puede extender la entrega.</p>
 
-        <h2 id="obligaciones">4 · Lo que necesitamos de ti</h2>
+        <h2 id="obligaciones" data-i18n="terms.s4.h">4 · Lo que necesitamos de ti</h2>
         <ul>
-          <li>Entregar material a tiempo y con derechos de uso (textos, fotos, logos).</li>
-          <li>Designar una persona que apruebe avances en máximo <strong>3 días hábiles</strong>.</li>
-          <li>No usar los entregables para fines ilícitos ni que infrinjan derechos de terceros.</li>
+          <li data-i18n="terms.s4.li0">Entregar material a tiempo y con derechos de uso (textos, fotos, logos).</li>
+          <li data-i18n-html="terms.s4.li1">Designar una persona que apruebe avances en máximo <strong>3 días hábiles</strong>.</li>
+          <li data-i18n="terms.s4.li2">No usar los entregables para fines ilícitos ni que infrinjan derechos de terceros.</li>
         </ul>
 
-        <h2 id="propiedad">5 · Propiedad intelectual</h2>
-        <p>Al liquidar el pago total, te cedemos los derechos de uso del entregable final (diseño y código hecho a medida para tu proyecto). Conservamos el derecho de mostrar el trabajo en nuestro portafolio, salvo acuerdo escrito en contra. Las herramientas, librerías y componentes propios de VJTech siguen siendo nuestros.</p>
+        <h2 id="propiedad" data-i18n="terms.s5.h">5 · Propiedad intelectual</h2>
+        <p data-i18n="terms.s5.p">Al liquidar el pago total, te cedemos los derechos de uso del entregable final (diseño y código hecho a medida para tu proyecto). Conservamos el derecho de mostrar el trabajo en nuestro portafolio, salvo acuerdo escrito en contra. Las herramientas, librerías y componentes propios de VJTech siguen siendo nuestros.</p>
 
-        <h2 id="cancelaciones">6 · Cancelaciones</h2>
+        <h2 id="cancelaciones" data-i18n="terms.s6.h">6 · Cancelaciones</h2>
         <ul>
-          <li>Si cancelas antes de iniciar, te devolvemos el anticipo menos <strong>15%</strong> por gastos administrativos.</li>
-          <li>Si cancelas con el trabajo iniciado, el anticipo no es reembolsable y se factura el avance realizado.</li>
-          <li>Si nosotros no podemos entregar lo cotizado, te devolvemos el 100% del anticipo.</li>
+          <li data-i18n-html="terms.s6.li0">Si cancelas antes de iniciar, te devolvemos el anticipo menos <strong>15%</strong> por gastos administrativos.</li>
+          <li data-i18n="terms.s6.li1">Si cancelas con el trabajo iniciado, el anticipo no es reembolsable y se factura el avance realizado.</li>
+          <li data-i18n="terms.s6.li2">Si nosotros no podemos entregar lo cotizado, te devolvemos el 100% del anticipo.</li>
         </ul>
 
-        <h2 id="soporte">7 · Soporte y garantía</h2>
-        <p>Toda entrega incluye <strong>30 días de soporte</strong> para corregir defectos de lo entregado, sin costo. No cubre cambios de alcance, contenido nuevo, ni fallas causadas por terceros (hosting, dominio, plugins externos) o por modificaciones que hagas al código. Vencido el plazo, ofrecemos planes mensuales opcionales.</p>
+        <h2 id="soporte" data-i18n="terms.s7.h">7 · Soporte y garantía</h2>
+        <p data-i18n-html="terms.s7.p">Toda entrega incluye <strong>30 días de soporte</strong> para corregir defectos de lo entregado, sin costo. No cubre cambios de alcance, contenido nuevo, ni fallas causadas por terceros (hosting, dominio, plugins externos) o por modificaciones que hagas al código. Vencido el plazo, ofrecemos planes mensuales opcionales.</p>
 
-        <h2 id="responsabilidad">8 · Responsabilidad</h2>
-        <p>Nuestra responsabilidad se limita al monto pagado por el servicio. No respondemos por daños indirectos, lucro cesante ni por interrupciones de servicios de terceros (registradores de dominio, hosting, tiendas de apps, WhatsApp, pasarelas de pago).</p>
+        <h2 id="responsabilidad" data-i18n="terms.s8.h">8 · Responsabilidad</h2>
+        <p data-i18n="terms.s8.p">Nuestra responsabilidad se limita al monto pagado por el servicio. No respondemos por daños indirectos, lucro cesante ni por interrupciones de servicios de terceros (registradores de dominio, hosting, tiendas de apps, WhatsApp, pasarelas de pago).</p>
 
-        <h2 id="contacto-legal">9 · Contacto y legislación</h2>
-        <p>Para dudas sobre estos términos escríbenos a <strong>hola@vjtech.mx</strong>. Estos términos se rigen por las leyes de México; cualquier controversia se someterá a los tribunales competentes de La Piedad, Michoacán.</p>
-        <p class="muted small">Pendiente: confirmar ciudad de jurisdicción y domicilio fiscal antes de publicar.</p>
+        <h2 id="contacto-legal" data-i18n="terms.s9.h">9 · Contacto y legislación</h2>
+        <p data-i18n-html="terms.s9.p">Para dudas sobre estos términos escríbenos a <strong>hola@vjtech.mx</strong>. Estos términos se rigen por las leyes de México; cualquier controversia se someterá a los tribunales competentes de La Piedad, Michoacán.</p>
+        <p class="muted small" data-i18n="terms.s9.small">Para aclaraciones sobre estos términos o su alcance, escríbenos a hola@vjtech.mx.</p>
       </article>
 
       <div class="cta">
-        <a href="index.html#contacto" class="btn primary">Volver y cotizar ↗</a>
-        <a href="privacidad.html" class="btn ghost">Ver aviso de privacidad</a>
+        <a href="index.html#contacto" class="btn primary" data-i18n="terms.ctaBack">Volver y cotizar ↗</a>
+        <a href="privacidad.html" class="btn ghost" data-i18n="terms.ctaPrivacy">Ver aviso de privacidad</a>
       </div>
     </section>
   </main>
 
   <footer>
     <div class="fgrid">
-      <div><strong>SERVICIOS</strong><p>Desarrollo web · Apps móviles<br />Landings · Sistemas ERP<br />Invitaciones virtuales · Hojas de presentación</p></div>
-      <div><strong>CONTACTO</strong><p><a href="mailto:hola@vjtech.mx">hola@vjtech.mx</a><br /><a href="https://wa.me/523521007318?text=Hola%20VJTech%2C%20quiero%20cotizar%20un%20proyecto" target="_blank" rel="noopener noreferrer">WhatsApp 352 1007 318</a></p></div>
-      <div><strong>VJTECH</strong><p>Agencia de software. Páginas, apps y sistemas a medida.</p></div>
+      <div><strong data-i18n="common.footer.servicesTitle">SERVICIOS</strong><p data-i18n-html="common.footer.servicesBody">Desarrollo web · Apps móviles<br>Landings · Sistemas web para negocio<br>Invitaciones virtuales · One-pages</p></div>
+      <div><strong data-i18n="common.footer.contactTitle">CONTACTO</strong><p><a href="mailto:hola@vjtech.mx">hola@vjtech.mx</a><br /><a href="https://wa.me/523521007318?text=Hola%20VJTech%2C%20quiero%20cotizar%20un%20proyecto" data-i18n-href="wa.prefillUrl" target="_blank" rel="noopener noreferrer">WhatsApp +52 352 1007 318<span class="sr-only" data-i18n="common.wa.newTab"> (abre en nueva pestaña)</span></a></p></div>
+      <div><strong data-i18n="common.footer.vjTitle">VJTECH</strong><p data-i18n="common.footer.vjBody">Agencia de software. Páginas, apps y sistemas a medida.</p></div>
     </div>
-    <p class="copy">© 2026 VJTech — <a href="privacidad.html">Privacidad</a> · <a href="terminos.html">Términos</a> · <a href="index.html#inicio">Back to top ↑</a></p>
+    <p class="copy">© 2026 VJTech — <a href="privacidad.html" data-i18n="common.footer.privacy">Privacidad</a> · <a href="terminos.html" data-i18n="common.footer.terms">Términos</a> · <a href="?lang=en" id="langToggle" data-lang-toggle data-i18n="common.lang.toggle">English</a> · <a href="index.html#inicio" data-i18n="common.footer.back">Volver arriba ↑</a></p>
   </footer>
 
+  <script src="translations.js" defer></script>
   <script src="legal.js" defer></script>
-  <a class="wa-fab" href="https://wa.me/523521007318?text=Hola%20VJTech%2C%20quiero%20cotizar%20un%20proyecto" target="_blank" rel="noopener noreferrer" aria-label="Escríbenos por WhatsApp">
+  <a class="wa-fab" href="https://wa.me/523521007318?text=Hola%20VJTech%2C%20quiero%20cotizar%20un%20proyecto" data-i18n-href="wa.prefillUrl" target="_blank" rel="noopener noreferrer" aria-label="Escríbenos por WhatsApp (abre en nueva pestaña)" data-i18n-aria-label="common.wa.label">
     <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-    <span class="wa-fab-txt">WhatsApp</span>
+    <span class="wa-fab-txt" data-i18n="common.wa.text">WhatsApp</span>
   </a>
 </body>
 </html>

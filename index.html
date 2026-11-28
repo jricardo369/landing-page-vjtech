@@ -1,31 +1,32 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-MX">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>VJTech — Desarrollo web, móvil y apps a medida</title>
-  <meta name="description" content="VJTech: páginas web, landings, páginas de presentación, invitaciones virtuales, hojas de presentación personal, apps móviles con Ionic y apps web con Angular para gestión de negocios." />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title data-i18n="home.meta.title">VJTech — Desarrollo web, móvil y apps a medida</title>
+  <meta name="description" data-i18n-content="home.meta.description" content="VJTech crea landings, páginas web, one-pages, invitaciones virtuales y apps o sistemas a medida con copy, diseño y deploy rápido." />
   <link rel="canonical" href="https://vjtech.mx/" />
-  <!-- Open Graph / Twitter (vista previa al compartir en WhatsApp y redes) -->
+  <!-- Open Graph / Twitter (vista al compartir en WhatsApp y redes) -->
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="es_MX" />
   <meta property="og:site_name" content="VJTech" />
-  <meta property="og:title" content="VJTech — Desarrollo web, móvil y apps a medida" />
-  <meta property="og:description" content="Páginas web, landings de alta conversión, invitaciones virtuales y apps móviles a medida. Código limpio, deploy rápido, soporte real." />
+  <meta property="og:title" data-i18n-content="home.meta.ogTitle" content="VJTech — Desarrollo web, móvil y apps a medida" />
+  <meta property="og:description" data-i18n-content="home.meta.ogDescription" content="Landings, páginas web, one-pages, invitaciones y apps a medida con copy, diseño y deploy rápido. Cotiza tu proyecto y recibe alcance y precio fijo." />
   <meta property="og:url" content="https://vjtech.mx/" />
   <meta property="og:image" content="https://vjtech.mx/logo.png" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="VJTech — Desarrollo web, móvil y apps a medida" />
-  <meta name="twitter:description" content="Páginas web, landings de alta conversión y apps móviles a medida." />
+  <meta name="twitter:title" data-i18n-content="home.meta.twTitle" content="VJTech — Desarrollo web, móvil y apps a medida" />
+  <meta name="twitter:description" data-i18n-content="home.meta.twDescription" content="Landings, páginas web, one-pages, invitaciones y apps a medida con copy, diseño y deploy rápido. Cotiza tu proyecto y recibe alcance y precio fijo." />
   <meta name="twitter:image" content="https://vjtech.mx/logo.png" />
   <!-- Analytics GA4: pon tu ID en ANALYTICS_ID dentro de app.js para activar la medición -->
   <meta name="referrer" content="strict-origin-when-cross-origin" />
-  <!-- CSP temporal vía meta (mover a headers nginx al desplegar en EC2) -->
+  <!-- CSP vía meta (mover a headers nginx al desplegar en EC2) -->
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.google-analytics.com; connect-src 'self' https:; form-action 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
+  <noscript><style>.splash{display:none!important}</style></noscript>
   <link rel="preload" as="image" href="logo.png" />
   <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png" />
   <link rel="icon" type="image/png" sizes="48x48" href="icons/favicon-48.png" />
@@ -38,175 +39,195 @@
   <meta name="apple-mobile-web-app-title" content="VJTech" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black" />
 </head>
-<body id="inicio">
+<body>
+  <a class="skip-link btn primary" href="#contenido" data-i18n="common.skip">Saltar al contenido</a>
   <!-- Splash de carga: mismo estilo que el hero. Se oculta al terminar de cargar (app.js) -->
-  <div class="splash" id="splash" role="status" aria-label="Cargando VJTech">
+  <div class="splash" id="splash" role="status" aria-label="Cargando VJTech" data-i18n-aria-label="common.splash.label">
+    <span class="sr-only" data-i18n="common.splash.sr">Cargando VJTech</span>
     <div class="splash-glow" aria-hidden="true"></div>
-    <div class="splash-logo"><img src="logo.png" alt="VJTech" width="150" height="54" /></div>
-    <p class="splash-kicker">AGENCIA DE SOFTWARE — WEB · MOBILE · CLOUD</p>
+    <div class="splash-logo"><img src="logo.png" alt="VJTech" width="1022" height="571" /></div>
+    <p class="splash-kicker" data-i18n="common.splash.kicker">AGENCIA DE SOFTWARE — WEB · MOBILE · CLOUD</p>
     <div class="splash-bar" aria-hidden="true"><i></i></div>
   </div>
   <header class="nav" id="topNav">
-    <a class="brand" href="#inicio" data-scroll aria-label="VJTech inicio">
+    <a class="brand" href="#inicio" data-scroll aria-label="VJTech inicio" data-i18n-aria-label="common.nav.brand">
       <span class="logo-slot" aria-hidden="true">
-        <img src="logo.png" alt="VJTech" width="150" height="54" />
+        <img src="logo.png" alt="VJTech" width="1022" height="571" />
       </span>
     </a>
-    <nav class="links" aria-label="Principal">
-      <a href="#inicio" data-scroll class="active">Inicio</a>
-      <a href="#servicios" data-scroll>Servicios</a>
-      <a href="#proyectos" data-scroll>Proyectos</a>
-      <a href="#proceso" data-scroll>Proceso</a>
-      <a href="#planes" data-scroll>Planes</a>
-      <a href="#contacto" data-scroll>Contacto</a>
+    <nav class="links" aria-label="Principal" data-i18n-aria-label="common.nav.main">
+      <a href="#inicio" data-scroll class="active" data-i18n="common.nav.home">Inicio</a>
+      <a href="#servicios" data-scroll data-i18n="common.nav.services">Servicios</a>
+      <a href="#proyectos" data-scroll data-i18n="common.nav.projects">Proyectos</a>
+      <a href="#casos" data-scroll data-i18n="common.nav.cases">Casos</a>
+      <a href="#proceso" data-scroll data-i18n="common.nav.process">Proceso</a>
+      <a href="#planes" data-scroll data-i18n="common.nav.plans">Planes</a>
+      <a href="#contacto" data-scroll data-i18n="common.nav.contact">Contacto</a>
     </nav>
     <div class="actions">
-      <a class="btn primary" href="#contacto" data-scroll>Cotizar ↗</a>
+      <a class="lang-btn" href="?lang=en" data-lang-toggle data-i18n="common.lang.short" data-i18n-aria-label="common.lang.switch" aria-label="Cambiar a inglés">EN</a>
+      <a class="btn primary" href="#contacto" data-scroll data-i18n="common.nav.quote">Cotizar ↗</a>
     </div>
-    <button class="menu" id="menuBtn" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <button class="menu" id="menuBtn" aria-controls="mobileMenu" aria-label="Abrir menú" aria-expanded="false" data-i18n-aria-label="common.nav.open">☰</button>
   </header>
-  <div class="mobile" id="mobileMenu">
-    <a href="#inicio" data-scroll>Inicio</a>
-    <a href="#servicios" data-scroll>Servicios</a>
-    <a href="#proyectos" data-scroll>Proyectos</a>
-    <a href="#proceso" data-scroll>Proceso</a>
-    <a href="#planes" data-scroll>Planes</a>
-    <a href="#contacto" data-scroll class="btn primary">Cotizar ↗</a>
-  </div>
+  <nav class="mobile" id="mobileMenu" aria-label="Principal móvil" data-i18n-aria-label="common.nav.mobile">
+    <a href="#inicio" data-scroll data-i18n="common.nav.home">Inicio</a>
+    <a href="#servicios" data-scroll data-i18n="common.nav.services">Servicios</a>
+    <a href="#proyectos" data-scroll data-i18n="common.nav.projects">Proyectos</a>
+    <a href="#casos" data-scroll data-i18n="common.nav.cases">Casos</a>
+    <a href="#proceso" data-scroll data-i18n="common.nav.process">Proceso</a>
+    <a href="#planes" data-scroll data-i18n="common.nav.plans">Planes</a>
+    <a href="#contacto" data-scroll class="btn primary" data-i18n="common.nav.quote">Cotizar ↗</a>
+  </nav>
 
-  <main>
+  <main id="contenido">
     <!-- HERO -->
-    <section class="hero">
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
       <div class="hero-bg" aria-hidden="true"></div>
       <div class="hero-inner">
-      <p class="kicker">AGENCIA DE SOFTWARE — WEB · MOBILE · CLOUD</p>
-      <h1><span>CONSTRUIMOS</span><br /><em>SOFTWARE QUE VENDE.</em></h1>
-      <p class="sub">Páginas web, landings de alta conversión, páginas de presentación, invitaciones virtuales y hojas de presentación personal, además de apps móviles a medida y sistemas web para gestionar tu negocio. Código limpio, deploy rápido, soporte real.</p>
+      <p class="kicker" data-i18n="home.hero.kicker">AGENCIA EN MÉXICO — WEB · APPS · SISTEMAS</p>
+      <h1 id="hero-title"><span data-i18n="home.hero.h1a">CONSTRUIMOS</span><br /><em data-i18n="home.hero.h1b">SOFTWARE QUE VENDE.</em></h1>
+      <p class="sub" data-i18n="home.hero.sub">Landings, sitios, one-pages e invitaciones para darte a conocer y vender; apps y sistemas para operar mejor. Alcance cerrado, entregas semanales, 30 días de soporte y precios base en MXN antes de IVA.</p>
       <div class="cta">
-        <a href="#servicios" class="btn primary" data-scroll>Ver servicios ↗</a>
-        <a href="#proyectos" class="btn ghost" data-scroll>Ver proyectos</a>
-        <a href="#casos" class="btn ghost" data-scroll>Casos de éxito</a>
+        <a href="#contacto" class="btn primary" data-scroll data-i18n="home.hero.cta">Cotizar mi proyecto ↗</a>
+        <a href="#planes" class="btn ghost" data-scroll data-i18n="home.hero.plans">Ver planes</a>
+        <a class="muted small" href="https://wa.me/523521007318?text=Hola%20VJTech%2C%20quiero%20cotizar%20un%20proyecto" data-i18n-href="wa.prefillUrl" target="_blank" rel="noopener noreferrer"><span data-i18n="home.hero.wa">¿Prefieres hablar? Escríbenos por WhatsApp</span><span class="sr-only" data-i18n="common.wa.newTab"> (abre en nueva pestaña)</span></a>
       </div>
       <div class="hero-cards">
-        <div class="hcard"><strong>NG</strong><span>Angular · web + landings</span></div>
-        <div class="hcard"><strong>IONIC</strong><span>iOS + Android a medida</span></div>
-        <div class="hcard"><strong>ERP</strong><span>sistemas para tu negocio</span></div>
+        <div class="hcard"><strong data-i18n="home.hero.c1t">VENTAS</strong><span data-i18n="home.hero.c1d">Landing o web para recibir solicitudes y pedidos</span></div>
+        <div class="hcard"><strong data-i18n="home.hero.c2t">PRESENCIA</strong><span data-i18n="home.hero.c2d">One-page o invitación lista en días</span></div>
+        <div class="hcard"><strong data-i18n="home.hero.c3t">OPERACIÓN</strong><span data-i18n="home.hero.c3d">App o sistema para citas, clientes e inventario</span></div>
       </div>
-      <div class="stack-bar" aria-label="Tecnologías">
+      <p class="muted small" data-i18n="home.hero.note">Elegimos la tecnología según tu objetivo.</p>
+      <div class="stack-bar" aria-label="Tecnologías" data-i18n-aria-label="home.hero.techLabel">
         <span>Angular</span><span>Ionic</span><span>TypeScript</span><span>HTML</span><span>CSS</span><span>Node</span><span>API REST</span>
       </div>
       </div>
     </section>
 
     <div class="marquee" aria-hidden="true"><div class="track" id="marqueeTrack">
-      <span>DESARROLLO WEB ✳ APPS MÓVILES ✳ LANDINGS ✳ INVITACIONES VIRTUALES ✳ HOJAS DE PRESENTACIÓN ✳ SISTEMAS ERP ✳ UI/UX ✳ APIS ✳ DESARROLLO WEB ✳ APPS MÓVILES ✳ LANDINGS ✳ INVITACIONES VIRTUALES ✳&nbsp;</span>
+      <span data-i18n-html="home.marquee">DESARROLLO WEB ✳ APPS MÓVILES ✳ LANDINGS ✳ INVITACIONES VIRTUALES ✳ ONE-PAGES ✳ SISTEMAS ERP ✳ UI/UX ✳ APIS ✳&nbsp;</span><span data-i18n-html="home.marquee">DESARROLLO WEB ✳ APPS MÓVILES ✳ LANDINGS ✳ INVITACIONES VIRTUALES ✳ ONE-PAGES ✳ SISTEMAS ERP ✳ UI/UX ✳ APIS ✳&nbsp;</span>
     </div></div>
 
     <!-- SERVICIOS -->
     <section id="servicios" class="section scroll-target">
-      <p class="label">01 / SERVICIOS — LO QUE HACEMOS</p>
-      <h2>TODO LO QUE TU NEGOCIO<br /><em>NECESITA EN DIGITAL.</em></h2>
-      <p class="muted">Ocho servicios, un solo equipo. Desde sistemas a medida hasta páginas sencillas como invitaciones y presentaciones personales. Toca cada tarjeta para ver el detalle.</p>
+      <p class="label" data-i18n="home.services.label">01 / SERVICIOS — LO QUE HACEMOS</p>
+      <h2><span data-i18n="home.services.h2a">ELIGE EL SERVICIO QUE</span><br /><em data-i18n="home.services.h2b">RESUELVE TU OBJETIVO.</em></h2>
+      <p class="muted" data-i18n="home.services.intro">Vendes, quieres darte a conocer o necesitas ordenar tu operación: aquí hay una opción. Si no sabes cuál elegir, describe tu objetivo y te la recomendamos.</p>
       <div class="grid3" id="services"></div>
     </section>
 
     <!-- PROYECTOS -->
     <section id="proyectos" class="section alt scroll-target">
-      <p class="label">02 / PROYECTOS — CASOS TIPO</p>
-      <h2>DEL LANDING AL SISTEMA COMPLETO.</h2>
-      <p class="muted">Filtra por tipo. Ejemplos del alcance que entregamos.</p>
-      <div class="filters">
-        <button class="chip active" data-f="all">Todos</button>
-        <button class="chip" data-f="web">Web</button>
-        <button class="chip" data-f="mobile">Móvil</button>
-        <button class="chip" data-f="sistema">Sistemas</button>
+      <p class="label" data-i18n="home.projects.label">02 / EJEMPLOS — ALCANCE POR TIPO</p>
+      <h2 data-i18n="home.projects.h2">DEL LANDING AL SISTEMA COMPLETO.</h2>
+      <p class="muted" data-i18n="home.projects.intro">Ejemplos de lo que podemos construir, no resultados de clientes. Filtra por tipo para ver el alcance.</p>
+      <div class="filters" role="group" aria-label="Filtrar proyectos" data-i18n-aria-label="home.projects.filterLabel">
+        <button class="chip active" data-f="all" aria-pressed="true" data-i18n="home.projects.all">Todos</button>
+        <button class="chip" data-f="web" aria-pressed="false" data-i18n="home.projects.web">Web</button>
+        <button class="chip" data-f="mobile" aria-pressed="false" data-i18n="home.projects.mobile">Móvil</button>
+        <button class="chip" data-f="sistema" aria-pressed="false" data-i18n="home.projects.sistema">Sistemas</button>
       </div>
+      <p id="filterStatus" class="sr-only" role="status" aria-live="polite"></p>
       <div class="agenda" id="projects"></div>
     </section>
 
     <!-- PROCESO -->
     <section id="proceso" class="section scroll-target">
-      <p class="label">03 / PROCESO — CÓMO TRABAJAMOS</p>
-      <h2>CLARO. RÁPIDO. SIN HUMO.</h2>
+      <p class="label" data-i18n="home.process.label">03 / PROCESO — CÓMO TRABAJAMOS</p>
+      <h2 data-i18n="home.process.h2">CLARO. RÁPIDO. SIN HUMO.</h2>
       <div class="grid4" id="steps"></div>
+    </section>
+
+    <!-- CASOS DE ÉXITO -->
+    <section id="casos" class="section alt scroll-target">
+      <p class="label" data-i18n="home.cases.label">04 / CASOS REALES — SISTEMAS EN PRODUCCIÓN</p>
+      <h2><span data-i18n="home.cases.h2a">SISTEMAS REALES QUE YA</span> <em data-i18n="home.cases.h2b">OPERAN.</em></h2>
+      <p class="muted" data-i18n="home.cases.intro">Apps reales que administran citas, lugares, paquetes y usuarios todos los días.</p>
+      <div class="grid4" id="casosGrid"></div>
+      <div class="cta">
+        <a href="#contacto" class="btn primary" data-scroll data-i18n="home.cases.cta">Cotizar un proyecto así ↗</a>
+      </div>
     </section>
 
     <!-- PLANES -->
     <section id="planes" class="section alt scroll-target">
-      <p class="label">04 / PLANES — ELIGE TU PUNTO DE PARTIDA</p>
-      <h2>UN PLAN PARA CADA ETAPA.</h2>
+      <p class="label" data-i18n="home.plans.label">05 / PLANES — PRECIOS BASE, ALCANCE CLARO</p>
+      <h2 data-i18n="home.plans.h2">UN PLAN PARA CADA ETAPA.</h2>
+      <p class="muted" data-i18n="home.plans.intro">Precios base en MXN antes de IVA. El alcance final, la vigencia de 15 días y el anticipo del 50% se confirman en la cotización por escrito. Dominio, hosting y SSL se cotizan aparte si los necesitas.</p>
       <div class="grid3">
-        <div class="price"><h3>Landing</h3><p class="p">$4,999</p><ul><li>1 landing page</li><li>Textos que venden + diseño + deploy</li><li>Formulario + botón a WhatsApp</li></ul><button class="btn ghost" data-plan="Landing">Elegir</button></div>
-        <div class="price hot"><h3>Negocio · Web</h3><p class="p">$12,999</p><ul><li>Página web 5 secciones</li><li>Panel administrable</li><li>SEO + Analytics</li></ul><button class="btn primary" data-plan="Negocio Web">Elegir</button></div>
-        <div class="price"><h3>A medida</h3><p class="p">Cotizar</p><ul><li>App móvil o sistema ERP</li><li>API + base de datos</li><li>Soporte prioritario</li></ul><button class="btn ghost" data-plan="A medida">Cotizar</button></div>
+        <div class="price"><h3 data-i18n="home.plans.landing.title">Landing</h3><p class="p" data-i18n="home.plans.landing.price">Desde $4,999</p><ul><li data-i18n="home.plans.landing.f0">1 landing page</li><li data-i18n="home.plans.landing.f1">Copy enfocado en conversión + diseño + deploy</li><li data-i18n="home.plans.landing.f2">Formulario + botón a WhatsApp</li><li data-i18n="home.plans.landing.f3">Hosting y SSL no incluidos (se revisan y cotizan si se necesitan)</li></ul><button class="btn ghost" data-plan="Landing" data-i18n="home.plans.landing.cta">Solicitar plan Landing desde $4,999 ↗</button></div>
+        <div class="price hot"><h3 data-i18n="home.plans.business.title">Negocio · Web</h3><p class="p" data-i18n="home.plans.business.price">Desde $12,999</p><ul><li data-i18n="home.plans.business.f0">Página web 5 secciones</li><li data-i18n="home.plans.business.f1">Panel para editar textos e imágenes</li><li data-i18n="home.plans.business.f2">SEO on-page + GA4 con tu cuenta</li><li data-i18n="home.plans.business.f3">Hosting y SSL no incluidos (se revisan y cotizan si se necesitan)</li></ul><button class="btn primary" data-plan="Negocio Web" data-i18n="home.plans.business.cta">Solicitar plan Web desde $12,999 ↗</button></div>
+        <div class="price"><h3 data-i18n="home.plans.custom.title">A medida</h3><p class="p" data-i18n="home.plans.custom.price">Cotizar</p><ul><li data-i18n="home.plans.custom.f0">App móvil o sistema ERP</li><li data-i18n="home.plans.custom.f1">API + base de datos</li><li data-i18n="home.plans.custom.f2">Soporte prioritario</li><li data-i18n="home.plans.custom.f3">Hosting y SSL no incluidos (se revisan y cotizan si se necesitan)</li></ul><button class="btn ghost" data-plan="A medida" data-i18n="home.plans.custom.cta">Solicitar cotización a medida ↗</button></div>
       </div>
     </section>
 
     <!-- CONTACTO -->
     <section id="contacto" class="section scroll-target">
-      <p class="label">05 / CONTACTO — COTIZA TU PROYECTO</p>
-      <h2>CUÉNTANOS QUÉ QUIERES CONSTRUIR.</h2>
+      <p class="label" data-i18n="home.contact.label">06 / CONTACTO — COTIZA TU PROYECTO</p>
+      <h2 data-i18n="home.contact.h2">CUÉNTANOS QUÉ QUIERES CONSTRUIR.</h2>
       <div class="booking">
-        <div class="days" id="servicesList"></div>
-        <div class="classes" id="serviceDetail"></div>
         <form id="quoteForm" action="#" method="post" novalidate>
-          <h3>Cotizar (demo)</h3>
-          <label class="sr-only" for="fName">Tu nombre</label>
-          <input required placeholder="Tu nombre" id="fName" name="nombre" type="text" autocomplete="name" maxlength="100" />
-          <label class="sr-only" for="fMail">Tu correo</label>
+          <h3 data-i18n="home.contact.title">Solicitar cotización</h3>
+          <p id="quoteError" class="muted small" role="alert" tabindex="-1"></p>
+          <label class="small muted" for="fMsg" data-i18n="home.contact.goalLabel">1 · ¿Qué quieres lograr?</label>
+          <textarea required minlength="20" id="fMsg" name="descripcion" rows="4" maxlength="2000" data-i18n-placeholder="home.contact.goalPlaceholder" placeholder="Ej. tengo una cafetería y quiero pedidos por WhatsApp; no sé si necesito landing o web."></textarea>
+          <p id="fMsgError" class="muted small"></p>
+          <h3 data-i18n="home.contact.dataTitle">2 · Tus datos</h3>
+          <label class="small muted" for="fName" data-i18n="home.contact.nameLabel">Tu nombre</label>
+          <input required minlength="2" data-i18n-placeholder="home.contact.namePlaceholder" placeholder="Tu nombre" id="fName" name="nombre" type="text" autocomplete="name" maxlength="100" />
+          <p id="fNameError" class="muted small"></p>
+          <label class="small muted" for="fMail" data-i18n="home.contact.emailLabel">Tu correo</label>
           <input required type="email" placeholder="tu@correo.com" id="fMail" name="correo" autocomplete="email" inputmode="email" maxlength="254" />
-          <label class="sr-only" for="fService">Servicio</label>
+          <p id="fMailError" class="muted small"></p>
+          <label class="small muted" for="fWa" data-i18n="home.contact.waLabel">WhatsApp (opcional)</label>
+          <input id="fWa" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" data-i18n-placeholder="home.contact.waPlaceholder" placeholder="55 1234 5678" maxlength="20" />
+          <label class="small muted" for="fService" data-i18n="home.contact.typeLabel">3 · Tipo de proyecto (opcional)</label>
           <select id="fService" name="tipo"></select>
-          <label class="sr-only" for="fMsg">Describe tu proyecto</label>
-          <textarea id="fMsg" name="descripcion" rows="3" maxlength="2000" placeholder="Describe tu proyecto: ej. necesito una landing + sistema de citas"></textarea>
+          <p id="fServiceError" class="muted small"></p>
+          <p class="muted small" data-i18n="home.contact.typeHint">Si aún no sabes cuál elegir, describe tu objetivo y te recomendamos la opción más adecuada.</p>
           <!-- Honeypot anti-spam: los humanos no lo ven ni lo llenan -->
           <div class="hp-wrap" aria-hidden="true">
-            <label class="sr-only" for="fWeb">No llenar</label>
+            <label class="sr-only" for="fWeb" data-i18n="home.contact.honeypot">No llenar</label>
             <input type="text" id="fWeb" name="website" tabindex="-1" autocomplete="off" />
           </div>
-          <button class="btn primary" type="submit">Enviar solicitud ↗</button>
-          <p class="muted small" id="quoteMsg">Completa el formulario y te contactaremos. Tus datos solo se usan para responder tu solicitud.</p>
+          <button class="btn primary" type="submit" data-i18n="home.contact.submit">Enviar solicitud ↗</button>
+          <a id="quoteWhatsApp" class="btn ghost" href="https://wa.me/523521007318" data-i18n-href="wa.prefillUrl" target="_blank" rel="noopener noreferrer" hidden><span data-i18n="home.contact.waFallback">Continuar por WhatsApp</span> <span class="sr-only" data-i18n="common.wa.newTab">(abre en nueva pestaña)</span></a>
+          <p class="muted small" id="quoteMsg" role="status" aria-live="polite" data-i18n="home.contact.defaultMsg">Completa el formulario y te contactaremos en 1 día hábil. Tus datos solo se usan para responder tu solicitud.</p>
+          <p class="muted small"><span data-i18n="home.contact.privacy">Al enviar aceptas el</span> <a href="privacidad.html" data-i18n="home.contact.privacyLink">Aviso de Privacidad</a>.</p>
         </form>
+        <div class="days" id="servicesList" role="group" aria-label="Tipo de proyecto"></div>
+        <div class="classes" id="serviceDetail" aria-live="polite"></div>
       </div>
     </section>
 
     <section class="section community">
-      <h2>CÓDIGO LIMPIO.<br />ENTREGA <em>RÁPIDA.</em></h2>
-      <p>Web, móvil y sistemas. Un equipo para todo tu producto digital.</p>
-      <a class="btn primary" href="#contacto" data-scroll>Empezar ↗</a>
+      <h2><span data-i18n="home.community.h2a">CÓDIGO LIMPIO.</span><br /><span data-i18n="home.community.h2pre">ENTREGA </span><em data-i18n="home.community.h2b">RÁPIDA.</em></h2>
+      <p data-i18n="home.community.body">Web, móvil y sistemas. Un equipo para todo tu producto digital.</p>
+      <a class="btn primary" href="#contacto" data-scroll data-i18n="home.community.cta">Cotizar mi proyecto ↗</a>
     </section>
 
     <section class="section">
-      <h2>PREGUNTAS FRECUENTES.</h2>
+      <h2 data-i18n="home.faq.title">PREGUNTAS FRECUENTES.</h2>
       <div class="faq" id="faq"></div>
-    </section>
-
-    <!-- CASOS DE ÉXITO -->
-    <section id="casos" class="section alt scroll-target">
-      <p class="label">06 / CASOS DE ÉXITO — SISTEMAS EN PRODUCCIÓN</p>
-      <h2>SISTEMAS QUE YA <em>OPERAN.</em></h2>
-      <p class="muted">Apps reales que administran citas, lugares, paquetes y usuarios todos los días.</p>
-      <div class="grid4" id="casosGrid"></div>
-      <div class="cta">
-        <a href="#contacto" class="btn primary" data-scroll>Quiero un sistema así ↗</a>
-      </div>
     </section>
   </main>
 
   <footer>
     <div class="fgrid">
-      <div><strong>SERVICIOS</strong><p>Desarrollo web · Apps móviles<br />Landings · Sistemas ERP<br />Invitaciones virtuales · Hojas de presentación</p></div>
-      <div><strong>CONTACTO</strong><p><a href="mailto:hola@vjtech.mx">hola@vjtech.mx</a><br /><a href="https://wa.me/523521007318?text=Hola%20VJTech%2C%20quiero%20cotizar%20un%20proyecto" target="_blank" rel="noopener noreferrer">WhatsApp 352 1007 318</a></p></div>
-      <div><strong>VJTECH</strong><p>Agencia de software. Páginas, apps y sistemas a medida.</p></div>
+      <div><strong data-i18n="common.footer.servicesTitle">SERVICIOS</strong><p data-i18n-html="common.footer.servicesBody">Desarrollo web · Apps móviles<br>Landings · Sistemas web para negocio<br>Invitaciones virtuales · One-pages</p></div>
+      <div><strong data-i18n="common.footer.contactTitle">CONTACTO</strong><p><a href="mailto:hola@vjtech.mx">hola@vjtech.mx</a><br /><a href="https://wa.me/523521007318?text=Hola%20VJTech%2C%20quiero%20cotizar%20un%20proyecto" data-i18n-href="wa.prefillUrl" target="_blank" rel="noopener noreferrer">WhatsApp +52 352 1007 318<span class="sr-only" data-i18n="common.wa.newTab"> (abre en nueva pestaña)</span></a></p></div>
+      <div><strong data-i18n="common.footer.vjTitle">VJTECH</strong><p data-i18n="common.footer.vjBody">Agencia de software. Páginas, apps y sistemas a medida.</p></div>
     </div>
-    <p class="copy">© 2026 VJTech — <a href="privacidad.html">Privacidad</a> · <a href="terminos.html">Términos</a> · <a href="#inicio" data-scroll>Back to top ↑</a></p>
+    <p class="copy">© 2026 VJTech — <a href="privacidad.html" data-i18n="common.footer.privacy">Privacidad</a> · <a href="terminos.html" data-i18n="common.footer.terms">Términos</a> · <a href="?lang=en" id="langToggle" data-lang-toggle data-i18n="common.lang.toggle">English</a> · <a href="#inicio" data-scroll data-i18n="common.footer.back">Volver arriba ↑</a></p>
   </footer>
 
-  <a class="wa-fab" href="https://wa.me/523521007318?text=Hola%20VJTech%2C%20quiero%20cotizar%20un%20proyecto" target="_blank" rel="noopener noreferrer" aria-label="Escríbenos por WhatsApp">
+  <a class="wa-fab" href="https://wa.me/523521007318?text=Hola%20VJTech%2C%20quiero%20cotizar%20un%20proyecto" data-i18n-href="wa.prefillUrl" target="_blank" rel="noopener noreferrer" aria-label="Escríbenos por WhatsApp (abre en nueva pestaña)" data-i18n-aria-label="common.wa.label">
     <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-    <span class="wa-fab-txt">WhatsApp</span>
+    <span class="wa-fab-txt" data-i18n="common.wa.text">WhatsApp</span>
   </a>
 
+  <script src="translations.js" defer></script>
   <script src="app.js" defer></script>
 </body>
 </html>

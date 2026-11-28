@@ -1,14 +1,14 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-MX">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Aviso de Privacidad — VJTech</title>
-  <meta name="description" content="Aviso de privacidad de VJTech: qué datos recabamos del formulario de cotización, para qué los usamos y cómo ejercer tus derechos ARCO." />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title data-i18n="priv.meta.title">Aviso de Privacidad — VJTech</title>
+  <meta name="description" data-i18n-content="priv.meta.description" content="Aviso de privacidad de VJTech: qué datos recabamos del formulario de cotización, para qué los usamos y cómo ejercer tus derechos ARCO." />
   <link rel="canonical" href="https://vjtech.mx/privacidad.html" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
-  <meta name="robots" content="noindex, follow" />
-  <!-- CSP temporal vía meta (mover a headers nginx al desplegar en EC2) -->
+  <meta name="robots" content="index, follow" />
+  <!-- CSP vía meta (mover a headers nginx al desplegar en EC2) -->
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https:; form-action 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -20,117 +20,126 @@
   <link rel="manifest" href="manifest.json" />
   <meta name="theme-color" content="#0d0d0f" />
   <meta name="apple-mobile-web-app-title" content="VJTech" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
 </head>
 <body id="inicio">
+  <a class="skip-link btn primary" href="#contenido" data-i18n="common.skip">Saltar al contenido</a>
   <header class="nav" id="topNav">
-    <a class="brand" href="index.html#inicio" aria-label="VJTech inicio">
+    <a class="brand" href="index.html#inicio" aria-label="VJTech inicio" data-i18n-aria-label="common.nav.brand">
       <span class="logo-slot" aria-hidden="true">
-        <img src="logo.png" alt="VJTech" width="150" height="54" />
+        <img src="logo.png" alt="VJTech" width="1022" height="571" />
       </span>
     </a>
-    <nav class="links" aria-label="Principal">
-      <a href="index.html#inicio">Inicio</a>
-      <a href="index.html#servicios">Servicios</a>
-      <a href="index.html#contacto">Contacto</a>
+    <nav class="links" aria-label="Principal" data-i18n-aria-label="common.nav.main">
+      <a href="index.html#inicio" data-i18n="common.nav.home">Inicio</a>
+      <a href="index.html#servicios" data-i18n="common.nav.services">Servicios</a>
+      <a href="index.html#contacto" data-i18n="common.nav.contact">Contacto</a>
     </nav>
     <div class="actions">
-      <a class="btn primary" href="index.html#contacto">Cotizar ↗</a>
+      <a class="lang-btn" href="?lang=en" data-lang-toggle data-i18n="common.lang.short" data-i18n-aria-label="common.lang.switch" aria-label="Cambiar a inglés">EN</a>
+      <a class="btn primary" href="index.html#contacto" data-i18n="common.nav.quote">Cotizar ↗</a>
     </div>
-    <button class="menu" id="menuBtn" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <button class="menu" id="menuBtn" aria-controls="mobileMenu" aria-label="Abrir menú" aria-expanded="false" data-i18n-aria-label="common.nav.open">☰</button>
   </header>
-  <div class="mobile" id="mobileMenu">
-    <a href="index.html#inicio">Inicio</a>
-    <a href="index.html#servicios">Servicios</a>
-    <a href="index.html#contacto" class="btn primary">Cotizar ↗</a>
-  </div>
+  <nav class="mobile" id="mobileMenu" aria-label="Principal móvil" data-i18n-aria-label="common.nav.mobile">
+    <a href="index.html#inicio" data-i18n="common.nav.home">Inicio</a>
+    <a href="index.html#servicios" data-i18n="common.nav.services">Servicios</a>
+    <a href="index.html#contacto" class="btn primary" data-i18n="common.nav.quote">Cotizar ↗</a>
+  </nav>
 
-  <main>
+  <main id="contenido">
     <section class="hero hero-compact">
       <div class="hero-bg" aria-hidden="true"></div>
       <div class="hero-inner">
-        <p class="kicker">AVISO DE PRIVACIDAD — LFPDPPP</p>
-        <h1>AVISO DE <em>PRIVACIDAD.</em></h1>
-        <p class="sub">Última actualización: 4 de octubre de 2026. Lee este aviso antes de enviarnos tus datos desde el formulario de cotización.</p>
+        <p class="kicker" data-i18n="priv.kicker">AVISO DE PRIVACIDAD — LFPDPPP</p>
+        <h1><span data-i18n="priv.h1a">AVISO DE</span> <em data-i18n="priv.h1b">PRIVACIDAD.</em></h1>
+        <p class="sub" data-i18n="priv.sub">Última actualización: 4 de octubre de 2026. Lee este aviso antes de enviarnos tus datos desde el formulario de cotización.</p>
       </div>
     </section>
 
     <section class="section legal">
-      <p class="label">CONTENIDO — LEE POR SECCIONES</p>
-      <nav class="toc" aria-label="Contenido del aviso">
-        <a href="#responsable">1 · Responsable</a>
-        <a href="#datos">2 · Datos que recabamos</a>
-        <a href="#finalidades">3 · Finalidades</a>
-        <a href="#transferencias">4 · Transferencias</a>
-        <a href="#arco">5 · Derechos ARCO</a>
-        <a href="#cookies">6 · Cookies y medición</a>
-        <a href="#seguridad">7 · Seguridad</a>
-        <a href="#cambios">8 · Cambios al aviso</a>
+      <p class="label" data-i18n="priv.label">CONTENIDO — LEE POR SECCIONES</p>
+      <nav class="toc" aria-label="Contenido del aviso" data-i18n-aria-label="priv.tocLabel">
+        <a href="#responsable" data-i18n="priv.toc.t1">1 · Responsable</a>
+        <a href="#datos" data-i18n="priv.toc.t2">2 · Datos que recabamos</a>
+        <a href="#finalidades" data-i18n="priv.toc.t3">3 · Finalidades</a>
+        <a href="#transferencias" data-i18n="priv.toc.t4">4 · Transferencias</a>
+        <a href="#arco" data-i18n="priv.toc.t5">5 · Derechos ARCO</a>
+        <a href="#cookies" data-i18n="priv.toc.t6">6 · Cookies y medición</a>
+        <a href="#seguridad" data-i18n="priv.toc.t7">7 · Seguridad</a>
+        <a href="#cambios" data-i18n="priv.toc.t8">8 · Cambios al aviso</a>
       </nav>
 
       <article class="legal-body">
-        <h2 id="responsable">1 · Responsable de tus datos</h2>
-        <p>VJTech, con correo de contacto <strong>hola@vjtech.mx</strong>, es responsable del tratamiento de los datos personales que nos compartas a través de este sitio, conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP).</p>
-        <p class="muted small">Pendiente: agregar domicilio fiscal del responsable antes de publicar.</p>
+        <h2 id="responsable" data-i18n="priv.s1.h">1 · Responsable de tus datos</h2>
+        <p data-i18n-html="priv.s1.p">VJTech, con correo de contacto <strong>hola@vjtech.mx</strong>, es responsable del tratamiento de los datos personales que nos compartas a través de este sitio, conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP).</p>
+        <p class="muted small" data-i18n="priv.s1.small">Para solicitar el domicilio del responsable o más información sobre el tratamiento de tus datos, escríbenos a hola@vjtech.mx.</p>
 
-        <h2 id="datos">2 · Datos que recabamos</h2>
-        <p>Únicamente los que escribes en el formulario de cotización:</p>
+        <h2 id="datos" data-i18n="priv.s2.h">2 · Datos que recabamos</h2>
+        <p data-i18n="priv.s2.intro">Únicamente los que escribes en el formulario de cotización:</p>
         <ul>
-          <li>Nombre</li>
-          <li>Correo electrónico</li>
-          <li>Tipo de servicio de tu interés</li>
-          <li>Descripción de tu proyecto</li>
+          <li data-i18n="priv.s2.li0">Nombre</li>
+          <li data-i18n="priv.s2.li1">Correo electrónico</li>
+          <li data-i18n="priv.s2.li2">WhatsApp (opcional)</li>
+          <li data-i18n="priv.s2.li3">Tipo de servicio de tu interés</li>
+          <li data-i18n="priv.s2.li4">Descripción de tu proyecto</li>
         </ul>
-        <p>No recabamos datos sensibles (salud, religión, opiniones políticas, etc.). Si los incluyes por error en la descripción, los eliminaremos al detectarlos.</p>
+        <p class="muted small" data-i18n="priv.s2.note">El envío automático está en su etapa final. Mientras tanto, el formulario prepara tu solicitud y puedes enviarla por WhatsApp; cuando el backend esté activo, los datos viajarán por HTTPS a nuestro servidor.</p>
+        <p data-i18n="priv.s2.noSensitive">No recabamos datos sensibles (salud, religión, opiniones políticas, etc.). Si los incluyes por error en la descripción, los eliminaremos al detectarlos.</p>
 
-        <h2 id="finalidades">3 · Para qué usamos tus datos</h2>
-        <p><strong>Finalidades primarias</strong> (necesarias para atenderte):</p>
+        <h2 id="finalidades" data-i18n="priv.s3.h">3 · Para qué usamos tus datos</h2>
+        <p data-i18n-html="priv.s3.primary"><strong>Finalidades primarias</strong> (necesarias para atenderte):</p>
         <ul>
-          <li>Responder tu solicitud y enviarte la cotización.</li>
-          <li>Dar seguimiento a la conversación comercial.</li>
+          <li data-i18n="priv.s3.p0">Responder tu solicitud y enviarte la cotización.</li>
+          <li data-i18n="priv.s3.p1">Dar seguimiento a la conversación comercial.</li>
         </ul>
-        <p><strong>Finalidades secundarias</strong> (opcionales): enviarte información de nuestros servicios. Puedes oponerte en cualquier momento escribiendo a <strong>hola@vjtech.mx</strong>.</p>
+        <p data-i18n-html="priv.s3.secondary"><strong>Finalidades secundarias</strong> (opcionales): enviarte información de nuestros servicios. Puedes oponerte en cualquier momento escribiendo a <strong>hola@vjtech.mx</strong>.</p>
 
-        <h2 id="transferencias">4 · Transferencias</h2>
-        <p>No vendemos ni transferimos tus datos a terceros con fines comerciales. Solo se compartirán cuando lo exija una autoridad competente conforme a la ley.</p>
+        <h2 id="transferencias" data-i18n="priv.s4.h">4 · Transferencias</h2>
+        <p data-i18n="priv.s4.p">No vendemos ni transferimos tus datos a terceros con fines comerciales. Los proveedores de infraestructura y medición (Google Fonts y Google Analytics 4, cuando esté activo) pueden procesar datos técnicos como la IP para entregar y medir el sitio. Solo compartiremos información con autoridades cuando lo exija la ley.</p>
+        <p class="muted small" data-i18n="priv.s4.geo">Para mostrar el sitio en el idioma según tu país consultamos el servicio ipapi.co con tu IP; solo usamos el código de país y lo conservamos en el almacenamiento de la sesión.</p>
 
-        <h2 id="arco">5 · Tus derechos ARCO</h2>
-        <p>Tienes derecho a <strong>Acceder, Rectificar, Cancelar u Oponerte</strong> al tratamiento de tus datos, así como a revocar tu consentimiento. Para ejercerlos:</p>
+        <h2 id="arco" data-i18n="priv.s5.h">5 · Tus derechos ARCO</h2>
+        <p data-i18n-html="priv.s5.p">Tienes derecho a <strong>Acceder, Rectificar, Cancelar u Oponerte</strong> al tratamiento de tus datos, así como a revocar tu consentimiento. Para ejercerlos:</p>
         <ul>
-          <li>Escríbenos a <strong>hola@vjtech.mx</strong> con el asunto "Derechos ARCO".</li>
-          <li>Indica tu nombre, el dato sobre el que ejerces el derecho y un medio para responderte.</li>
-          <li>Respondemos en un máximo de <strong>20 días hábiles</strong>.</li>
+          <li data-i18n-html="priv.s5.li0">Escríbenos a <strong>hola@vjtech.mx</strong> con el asunto "Derechos ARCO".</li>
+          <li data-i18n="priv.s5.li1">Indica tu nombre, el dato sobre el que ejerces el derecho y un medio para responderte.</li>
+          <li data-i18n-html="priv.s5.li2">Respondemos en un máximo de <strong>20 días hábiles</strong>.</li>
         </ul>
 
-        <h2 id="cookies">6 · Cookies y medición</h2>
-        <p>Este sitio puede usar medición de visitas (Google Analytics 4) y carga recursos externos (Google Fonts). Puedes activar "No rastrear" (Do Not Track) en tu navegador: nuestra medición lo respeta y no se activa. Consulta también las políticas de esos proveedores.</p>
+        <h2 id="cookies" data-i18n="priv.s6.h">6 · Cookies y medición</h2>
+        <p data-i18n="priv.s6.p">Google Analytics 4 permanece desactivado hasta que configuremos el ID de medición; cuando se active, respetará "No rastrear" (Do Not Track). Google Fonts se carga desde Google para mostrar las tipografías. Consulta también las políticas de esos proveedores.</p>
 
-        <h2 id="seguridad">7 · Seguridad</h2>
-        <p>Protegemos tus datos con transmisión cifrada (HTTPS), validación de formularios, control anti-spam y almacenamiento mínimo: no conservamos tu nombre, correo ni descripción en tu navegador más allá de la sesión necesaria.</p>
+        <h2 id="seguridad" data-i18n="priv.s7.h">7 · Seguridad</h2>
+        <p data-i18n="priv.s7.p">Protegemos tus datos con transmisión cifrada (HTTPS), validación de formularios, control anti-spam y almacenamiento mínimo: no conservamos tu nombre, correo ni descripción en tu navegador más allá de la sesión necesaria.</p>
 
-        <h2 id="cambios">8 · Cambios a este aviso</h2>
-        <p>Publicaremos aquí cualquier actualización con su fecha. El uso del formulario después de un cambio implica tu aceptación del aviso vigente.</p>
+        <h2 id="cambios" data-i18n="priv.s8.h">8 · Cambios a este aviso</h2>
+        <p data-i18n="priv.s8.p">Publicaremos aquí cualquier actualización con su fecha. El uso del formulario después de un cambio implica tu aceptación del aviso vigente.</p>
       </article>
 
       <div class="cta">
-        <a href="index.html#contacto" class="btn primary">Volver y cotizar ↗</a>
-        <a href="index.html#inicio" class="btn ghost">Ir al inicio</a>
+        <a href="index.html#contacto" class="btn primary" data-i18n="priv.ctaBack">Volver y cotizar ↗</a>
+        <a href="index.html#inicio" class="btn ghost" data-i18n="priv.ctaHome">Ir al inicio</a>
       </div>
     </section>
   </main>
 
   <footer>
     <div class="fgrid">
-      <div><strong>SERVICIOS</strong><p>Desarrollo web · Apps móviles<br />Landings · Sistemas ERP<br />Invitaciones virtuales · Hojas de presentación</p></div>
-      <div><strong>CONTACTO</strong><p><a href="mailto:hola@vjtech.mx">hola@vjtech.mx</a><br /><a href="https://wa.me/523521007318?text=Hola%20VJTech%2C%20quiero%20cotizar%20un%20proyecto" target="_blank" rel="noopener noreferrer">WhatsApp 352 1007 318</a></p></div>
-      <div><strong>VJTECH</strong><p>Agencia de software. Páginas, apps y sistemas a medida.</p></div>
+      <div><strong data-i18n="common.footer.servicesTitle">SERVICIOS</strong><p data-i18n-html="common.footer.servicesBody">Desarrollo web · Apps móviles<br>Landings · Sistemas web para negocio<br>Invitaciones virtuales · One-pages</p></div>
+      <div><strong data-i18n="common.footer.contactTitle">CONTACTO</strong><p><a href="mailto:hola@vjtech.mx">hola@vjtech.mx</a><br /><a href="https://wa.me/523521007318?text=Hola%20VJTech%2C%20quiero%20cotizar%20un%20proyecto" data-i18n-href="wa.prefillUrl" target="_blank" rel="noopener noreferrer">WhatsApp +52 352 1007 318<span class="sr-only" data-i18n="common.wa.newTab"> (abre en nueva pestaña)</span></a></p></div>
+      <div><strong data-i18n="common.footer.vjTitle">VJTECH</strong><p data-i18n="common.footer.vjBody">Agencia de software. Páginas, apps y sistemas a medida.</p></div>
     </div>
-    <p class="copy">© 2026 VJTech — <a href="privacidad.html">Privacidad</a> · <a href="terminos.html">Términos</a> · <a href="index.html#inicio">Back to top ↑</a></p>
+    <p class="copy">© 2026 VJTech — <a href="privacidad.html" data-i18n="common.footer.privacy">Privacidad</a> · <a href="terminos.html" data-i18n="common.footer.terms">Términos</a> · <a href="?lang=en" id="langToggle" data-lang-toggle data-i18n="common.lang.toggle">English</a> · <a href="index.html#inicio" data-i18n="common.footer.back">Volver arriba ↑</a></p>
   </footer>
 
+  <script src="translations.js" defer></script>
   <script src="legal.js" defer></script>
-  <a class="wa-fab" href="https://wa.me/523521007318?text=Hola%20VJTech%2C%20quiero%20cotizar%20un%20proyecto" target="_blank" rel="noopener noreferrer" aria-label="Escríbenos por WhatsApp">
+  <a class="wa-fab" href="https://wa.me/523521007318?text=Hola%20VJTech%2C%20quiero%20cotizar%20un%20proyecto" data-i18n-href="wa.prefillUrl" target="_blank" rel="noopener noreferrer" aria-label="Escríbenos por WhatsApp (abre en nueva pestaña)" data-i18n-aria-label="common.wa.label">
     <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-    <span class="wa-fab-txt">WhatsApp</span>
+    <span class="wa-fab-txt" data-i18n="common.wa.text">WhatsApp</span>
   </a>
 </body>
 </html>
