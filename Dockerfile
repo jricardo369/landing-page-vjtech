@@ -1,4 +1,4 @@
-﻿# Landing VJ Tech + sub-sitios (/team-thunder, /invitacion-vjtech)
+# Landing VJ Tech + sub-sitios (/team-thunder, /invitacion-vjtech)
 # Puerto interno: 80 (red interna docker compose; proxy publica host:80)
 FROM nginx:1.27-alpine
 
